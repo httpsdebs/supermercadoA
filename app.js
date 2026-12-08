@@ -511,10 +511,11 @@ function tick(now) {
   if (flights.length || sparks.length || Math.abs(spring) + Math.abs(springSpeed) > .012) requestFrame();
   else { lastTime = spring = springSpeed = 0; badge.style.transform = ""; }
 }
-function flyToCart(card) {
+function flyToCart(card,button) {
   if (reduceMotion.matches || document.hidden || flights.length >= 8) return;
   const source = card.querySelector("img");
-  const origin = (card.classList.contains("is-flipped") ? card : source).getBoundingClientRect();
+  const actual=(card.classList.contains("is-flipped")?card:source).getBoundingClientRect();
+  const origin=button&&(!actual.width||actual.bottom<0||actual.top>innerHeight)?button.getBoundingClientRect():actual;
   const end = cartButton.getBoundingClientRect();
   const size = Math.min(82,origin.width,origin.height);
   const x = origin.left + origin.width / 2;
@@ -563,6 +564,8 @@ document.querySelector("#checkout").addEventListener("click", () => {
   for (const [id, count] of quantities) lines.push(count + " × " + products[id].name + "  " + money.format(count * products[id].cents / 100));
   document.querySelector("#receipt-body").textContent = lines.join("\n") + "\n\nTOTAL  " + document.querySelector("#subtotal").value + "\nSem valor fiscal · nenhuma cobrança";
   receipt.hidden = false;
+  document.querySelector("#new-purchase").focus({preventScroll:true});
+  receipt.scrollIntoView({behavior:reduceMotion.matches?"instant":"smooth",block:"nearest"});
   receiptAnimation?.cancel();
   if (!reduceMotion.matches) receiptAnimation = receipt.animate([
     {clipPath:"inset(0 0 100% 0)",translate:"0 -12px"},
@@ -572,3 +575,32 @@ document.querySelector("#checkout").addEventListener("click", () => {
   window.studio.play(7);
 });
 updateEstimate();
+
+const grill = document.querySelector("#grill-kit");
+let kitPulse=0;
+grill.addEventListener("click",()=>{
+  const batch=++kitPulse;
+  [0,9,40,56].forEach((id,i)=>{
+    quantities.set(id,(quantities.get(id)||0)+1);
+    const card=grid.querySelector('[data-product="'+id+'"]');
+    if(!reduceMotion.matches&&card)window.setTimeout(()=>{
+      if(batch===kitPulse&&!document.hidden&&!cart.open){flyToCart(card,grill);window.studio.play(i*2);}
+    },i*135);
+  });
+  renderCart();
+  const notice=document.querySelector("#notice");
+  notice.textContent="Kit Churrasco adicionado. Quatro unidades no carrinho.";
+  clearTimeout(noticeTimer);
+  noticeTimer=setTimeout(()=>{notice.textContent="";},2500);
+});
+document.querySelector("#new-purchase").addEventListener("click",()=>{
+  kitPulse++;
+  stopMotion();
+  quantities.clear();
+  document.querySelector("#receipt").hidden=true;
+  document.querySelector("#receipt-body").textContent="";
+  document.querySelector("#checkout-status").textContent="Carrinho pronto para uma nova compra.";
+  renderCart();
+  cart.close();
+  document.querySelector("#open-cart").focus();
+});

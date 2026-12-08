@@ -76,3 +76,12 @@ footer {padding:1rem 0;border-top:1px solid #b6c2b6;}
 .top nav a {border-bottom:2px solid #ea580c;text-decoration:none;padding:.1rem .3rem;font-size:.88rem;}
 .top .audio-switch {order:-1;border:1px dashed #738976;border-radius:100vmax;}
 @media(max-width:610px) {.nav {grid-template-columns:1fr;}.top nav {justify-content:flex-start;}}
+
+.kit {display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;background:#f0e2d5;border:1px solid #c99977;padding:clamp(.65rem,3vw,1.3rem);margin-block:1rem;}
+.kit .edition {margin:0 0 .3rem;}
+.kit p:last-child {margin:0;}
+.nutrition-note {display:block;font-size:.7rem;line-height:1.32;margin-top:.32rem;}
+.product-back dl {font-size:.74rem;gap:.22rem;margin:.4rem 0;}
+.product-back dd {line-height:1.35;}
+#receipt {background:repeating-linear-gradient(0deg,#fffdf4 0 3px,#f6eedb 3px 4px);transform-origin:top center;}
+#receipt::after {content:"";display:block;height:.55rem;margin:.65rem -1rem -1rem;background:linear-gradient(135deg,transparent 25%,#faf7f2 25% 75%,transparent 75%) 0 0/12px 12px;}
