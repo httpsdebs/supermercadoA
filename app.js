@@ -408,50 +408,167 @@ category.addEventListener("change", filter);
 filter();
 renderCart();
 
-const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
+
+const reduceMotion = window.studio.motion;
 const cartButton = document.querySelector("#open-cart");
 const badge = document.querySelector("#cart-count");
-const flights = new Set();
-let pulse;
-reduceMotion.addEventListener("change", () => {
-  if (!reduceMotion.matches) return;
-  for (const flight of flights) flight.cancel();
-  pulse?.cancel();
-});
-function flyToCart(card) {
-  if (reduceMotion.matches || flights.size >= 8) return;
-  const source = card.querySelector("img");
-  const from = (card.classList.contains("is-flipped") ? card : source).getBoundingClientRect();
-  const destination = cartButton.getBoundingClientRect();
-  const flyer = source.cloneNode();
-  flyer.removeAttribute("loading");
-  flyer.className = "cart-flight";
-  flyer.setAttribute("aria-hidden", "true");
-  const size = Math.min(88, from.width, from.height);
-  const x = from.left + from.width / 2;
-  const y = Math.max(12, Math.min(innerHeight - 12, from.top + from.height / 2));
-  const targetX = Math.max(12, Math.min(innerWidth - 12, destination.left + destination.width / 2));
-  const targetY = Math.max(12, Math.min(innerHeight - 12, destination.top + destination.height / 2));
-  Object.assign(flyer.style, { width:size + "px", height:size + "px", left:(x - size / 2) + "px", top:(y - size / 2) + "px" });
-  document.body.append(flyer);
-  const dx = targetX - x;
-  const dy = targetY - y;
-  const arc = Math.min(115, innerHeight * .16);
-  const flight = flyer.animate([
-    { transform:"translate(0,0) scale(1)", offset:0 },
-    { transform:`translate(${dx * .22}px,${dy * .18 - arc}px) rotate(-16deg) scale(.94)`, offset:.35 },
-    { transform:`translate(${dx * .82}px,${dy * .75 - arc * .48}px) rotate(12deg) scale(.48)`, offset:.72 },
-    { transform:`translate(${dx}px,${dy}px) scale(.09)`, opacity:0, offset:1 }
-  ], { duration:650, easing:"cubic-bezier(.21,.75,.39,1)" });
-  flights.add(flight);
-  function clean() { flights.delete(flight); flyer.remove(); }
-  flight.oncancel = clean;
-  flight.onfinish = () => {
-    clean();
-    pulse?.cancel();
-    pulse = badge.animate([
-      { transform:"scale(1)" }, { transform:"scale(1.48)" },
-      { transform:"scale(.86)" }, { transform:"scale(1.12)" }, { transform:"scale(1)" }
-    ], { duration:410, easing:"ease-out" });
-  };
+const trail = document.querySelector("#market-trail");
+const trailCtx = trail.getContext("2d");
+const flights = [];
+const sparks = [];
+let frame = 0;
+let lastTime = 0;
+let spring = 0;
+let springSpeed = 0;
+let tilted;
+let tiltPoint;
+let receiptAnimation;
+
+function resetTilt(card) {
+  if (!card) return;
+  for (const prop of ["--rx", "--ry", "--shine"]) card.style.removeProperty(prop);
 }
+grid.addEventListener("pointermove", event => {
+  if (reduceMotion.matches || event.pointerType !== "mouse") return;
+  const card = event.target.closest(".card");
+  if (tilted !== card) resetTilt(tilted);
+  tilted = card;
+  tiltPoint = card && { x:event.clientX, y:event.clientY };
+  requestFrame();
+});
+grid.addEventListener("pointerleave", () => { resetTilt(tilted); tilted = tiltPoint = undefined; });
+
+function syncTrail() {
+  if (!trailCtx) return;
+  const dpr = Math.min(devicePixelRatio || 1, 1.5);
+  trail.width = Math.round(innerWidth * dpr);
+  trail.height = Math.round(innerHeight * dpr);
+  trailCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+}
+window.addEventListener("resize", syncTrail);
+syncTrail();
+
+function requestFrame() {
+  if (!frame && !document.hidden && !reduceMotion.matches) frame = requestAnimationFrame(tick);
+}
+function stopMotion() {
+  if (frame) cancelAnimationFrame(frame);
+  frame = lastTime = spring = springSpeed = 0;
+  flights.splice(0).forEach(flight => flight.image.remove());
+  sparks.length = 0;
+  badge.style.transform = "";
+  resetTilt(tilted);
+  tilted = tiltPoint = undefined;
+  trailCtx?.clearRect(0, 0, innerWidth, innerHeight);
+  receiptAnimation?.cancel();
+}
+document.addEventListener("visibilitychange", () => { if (document.hidden) stopMotion(); });
+reduceMotion.addEventListener("change", () => { if (reduceMotion.matches) stopMotion(); });
+function tick(now) {
+  frame = 0;
+  if (document.hidden || reduceMotion.matches) return;
+  const dt = lastTime ? Math.min(.034, (now - lastTime) / 1000) : 1 / 60;
+  lastTime = now;
+  if (tilted && tiltPoint) {
+    const rect = tilted.getBoundingClientRect();
+    const x = (tiltPoint.x - rect.left) / rect.width - .5;
+    const y = (tiltPoint.y - rect.top) / rect.height - .5;
+    tilted.style.setProperty("--rx", (-y * 11).toFixed(2) + "deg");
+    tilted.style.setProperty("--ry", (x * 15).toFixed(2) + "deg");
+    tilted.style.setProperty("--px", (x + .5) * 100 + "%");
+    tilted.style.setProperty("--py", (y + .5) * 100 + "%");
+    tilted.style.setProperty("--shine", ".65");
+    tiltPoint = undefined;
+  }
+  for (let i = flights.length - 1; i >= 0; i--) {
+    const f = flights[i];
+    const t = Math.min(1, Math.max(0, (now - f.start) / 640));
+    const x = f.x + f.dx * t;
+    const y = f.y + f.dy * t - f.arc * 4 * t * (1 - t);
+    f.image.style.transform = `translate3d(${x}px,${y}px,0) rotate(${t * 37}deg) scale(${1 - .91 * t})`;
+    if (trailCtx && sparks.length < 100) sparks.push({ x,y,vx:(Math.random() - .5) * 110,vy:-32-Math.random()*55,life:.34 });
+    if (t < 1) continue;
+    f.image.remove();
+    flights.splice(i, 1);
+    springSpeed += 8.8;
+  }
+  trailCtx?.clearRect(0, 0, innerWidth, innerHeight);
+  for (let i = sparks.length - 1; i >= 0; i--) {
+    const spark = sparks[i];
+    spark.life -= dt;
+    if (spark.life <= 0) { sparks.splice(i, 1); continue; }
+    spark.x += spark.vx * dt;
+    spark.y += spark.vy * dt;
+    spark.vy += 220 * dt;
+    trailCtx.globalAlpha = spark.life / .34;
+    trailCtx.fillStyle = i % 2 ? "#ea580c" : "#547f4a";
+    trailCtx.fillRect(spark.x, spark.y, 3, 3);
+  }
+  if (trailCtx) trailCtx.globalAlpha = 1;
+  springSpeed += (-135 * spring - 14 * springSpeed) * dt;
+  spring += springSpeed * dt;
+  badge.style.transform = `scale(${1 + Math.max(-.15,Math.min(.65,spring))})`;
+  if (flights.length || sparks.length || Math.abs(spring) + Math.abs(springSpeed) > .012) requestFrame();
+  else { lastTime = spring = springSpeed = 0; badge.style.transform = ""; }
+}
+function flyToCart(card) {
+  if (reduceMotion.matches || document.hidden || flights.length >= 8) return;
+  const source = card.querySelector("img");
+  const origin = (card.classList.contains("is-flipped") ? card : source).getBoundingClientRect();
+  const end = cartButton.getBoundingClientRect();
+  const size = Math.min(82,origin.width,origin.height);
+  const x = origin.left + origin.width / 2;
+  const y = Math.max(14, Math.min(innerHeight - 14, origin.top + origin.height / 2));
+  const image = source.cloneNode();
+  image.removeAttribute("loading");
+  image.className = "cart-flight";
+  image.setAttribute("aria-hidden","true");
+  Object.assign(image.style, { left:-size / 2 + "px", top:-size / 2 + "px", width:size + "px", height:size + "px", transform:`translate(${x}px,${y}px)` });
+  document.body.append(image);
+  flights.push({ image,x,y,dx:end.left + end.width / 2 - x,dy:end.top + end.height / 2 - y,arc:Math.min(90,innerHeight * .16),start:performance.now() });
+  requestFrame();
+}
+
+const ingredients = [
+  [[/^Tomate carmem/i,.15],[/^Cebola/i,.07],[/^Limão taiti/i,.06]],
+  [[/^Coxinha da asa/i,.24],[/^Arroz branco/i,.11]]
+].map(recipe => recipe.map(([name, amount]) => ({ id:products.findIndex(product => name.test(product.name)), amount })));
+const recipe = document.querySelector("#recipe");
+const servings = document.querySelector("#servings");
+const recipeTotal = document.querySelector("#recipe-total");
+function combo() {
+  const count = Math.max(1, Math.min(24, Math.floor(Number(servings.value)) || 1));
+  return ingredients[Number(recipe.value) || 0].filter(item => item.id !== -1).map(item => {
+    const packageSize = /^Arroz branco/i.test(products[item.id].name) ? 5 : 1;
+    return { id:item.id, quantity:Math.ceil(item.amount * count / packageSize) };
+  });
+}
+function updateEstimate() {
+  const estimate = combo().reduce((sum,item) => sum + products[item.id].cents * item.quantity, 0);
+  recipeTotal.value = "Estimativa por unidades do encarte: " + money.format(estimate / 100);
+}
+recipe.addEventListener("change", updateEstimate);
+servings.addEventListener("input", updateEstimate);
+document.querySelector("#add-combo").addEventListener("click", () => {
+  for (const { id, quantity } of combo()) quantities.set(id, (quantities.get(id) || 0) + quantity);
+  renderCart();
+  document.querySelector("#checkout-status").textContent = "Combo adicionado.";
+  window.studio.play(4);
+});
+document.querySelector("#checkout").addEventListener("click", () => {
+  const status = document.querySelector("#checkout-status");
+  if (!quantities.size) { status.textContent = "Adicione uma oferta antes de finalizar."; return; }
+  const receipt = document.querySelector("#receipt");
+  const lines = [];
+  for (const [id, count] of quantities) lines.push(count + " × " + products[id].name + "  " + money.format(count * products[id].cents / 100));
+  document.querySelector("#receipt-body").textContent = lines.join("\n") + "\n\nTOTAL  " + document.querySelector("#subtotal").value + "\nSem valor fiscal · nenhuma cobrança";
+  receipt.hidden = false;
+  receiptAnimation?.cancel();
+  if (!reduceMotion.matches) receiptAnimation = receipt.animate([
+    {clipPath:"inset(0 0 100% 0)",translate:"0 -12px"},
+    {clipPath:"inset(0)",translate:"0 0"}
+  ], { duration:560,easing:"steps(12,end)" });
+  status.textContent = "Cupom demonstrativo emitido.";
+  window.studio.play(7);
+});
+updateEstimate();

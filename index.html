@@ -6,10 +6,11 @@
   <meta name="description" content="Mercado digital que organiza as ofertas do catálogo original por corredor e permite simular compras.">
   <title>Supermercado A</title>
   <link rel="stylesheet" href="./styles.css">
+  <script src="./studio.js" defer></script>
   <script src="./app.js" defer></script>
 </head>
 <body>
-  <header class="top"><div class="wrap nav"><a class="brand" href="./">Supermercado A</a><nav aria-label="Navegação principal"><a href="#ofertas">Corredores</a><a href="./Projeto/contato.html">Contato</a><button type="button" id="open-cart"><span aria-hidden="true">▤</span> Carrinho <span id="cart-count">(0)</span></button></nav></div></header>
+  <header class="top"><div class="wrap nav"><a class="brand" href="./">Supermercado A</a><nav aria-label="Navegação principal"><a href="#ofertas">Corredores</a><a href="./Projeto/contato.html">Contato</a><button type="button" id="open-cart"><span aria-hidden="true">▤</span> Carrinho <span id="cart-count">(0)</span></button><button class="audio-switch" id="studio-audio" type="button" aria-pressed="false">Som desligado</button></nav></div></header>
   <main class="wrap"><section class="produce">
   <div><p class="edition">A feira na sua cesta</p><h1>Escolha.<br><em>Leve à mesa.</em></h1><a href="#ofertas">Percorrer as ofertas ↓</a></div>
   <figure><img src="./Projeto/imagens/img48.png" alt="Abacaxi pérola"><figcaption>Da seção de frutas</figcaption></figure>
@@ -22,7 +23,7 @@
     </div>
     <div class="product-back" id="details-0" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Picanha Friboi tradicional peça a vácuo</h3>
-      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 57,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 57,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-0" aria-expanded="false" aria-label="Detalhes de Picanha Friboi tradicional peça a vácuo">Detalhes</button><button data-add="0" type="button" aria-label="Adicionar Picanha Friboi tradicional peça a vácuo">Adicionar</button></div>
@@ -34,7 +35,7 @@
     </div>
     <div class="product-back" id="details-1" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Fraldinha Friboi peça kg</h3>
-      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 36,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 36,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-1" aria-expanded="false" aria-label="Detalhes de Fraldinha Friboi peça kg">Detalhes</button><button data-add="1" type="button" aria-label="Adicionar Fraldinha Friboi peça kg">Adicionar</button></div>
@@ -46,7 +47,7 @@
     </div>
     <div class="product-back" id="details-2" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Contrafilé pedaço</h3>
-      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 41,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 41,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-2" aria-expanded="false" aria-label="Detalhes de Contrafilé pedaço">Detalhes</button><button data-add="2" type="button" aria-label="Adicionar Contrafilé pedaço">Adicionar</button></div>
@@ -58,7 +59,7 @@
     </div>
     <div class="product-back" id="details-3" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Paleta de cordeiro Do Chef congelada peça</h3>
-      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 45,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 45,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-3" aria-expanded="false" aria-label="Detalhes de Paleta de cordeiro Do Chef congelada peça">Detalhes</button><button data-add="3" type="button" aria-label="Adicionar Paleta de cordeiro Do Chef congelada peça">Adicionar</button></div>
@@ -70,7 +71,7 @@
     </div>
     <div class="product-back" id="details-4" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Cupim Friboi pedaço</h3>
-      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 36,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 36,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-4" aria-expanded="false" aria-label="Detalhes de Cupim Friboi pedaço">Detalhes</button><button data-add="4" type="button" aria-label="Adicionar Cupim Friboi pedaço">Adicionar</button></div>
@@ -82,7 +83,7 @@
     </div>
     <div class="product-back" id="details-5" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Picanha suína Pamplona temperada resfriada peça</h3>
-      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 26,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 26,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-5" aria-expanded="false" aria-label="Detalhes de Picanha suína Pamplona temperada resfriada peça">Detalhes</button><button data-add="5" type="button" aria-label="Adicionar Picanha suína Pamplona temperada resfriada peça">Adicionar</button></div>
@@ -94,7 +95,7 @@
     </div>
     <div class="product-back" id="details-6" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Costela suína Perdigão a granel</h3>
-      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 21,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 21,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-6" aria-expanded="false" aria-label="Detalhes de Costela suína Perdigão a granel">Detalhes</button><button data-add="6" type="button" aria-label="Adicionar Costela suína Perdigão a granel">Adicionar</button></div>
@@ -106,7 +107,7 @@
     </div>
     <div class="product-back" id="details-7" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Bisteca suína Sadia a granel</h3>
-      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 17,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 17,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-7" aria-expanded="false" aria-label="Detalhes de Bisteca suína Sadia a granel">Detalhes</button><button data-add="7" type="button" aria-label="Adicionar Bisteca suína Sadia a granel">Adicionar</button></div>
@@ -118,7 +119,7 @@
     </div>
     <div class="product-back" id="details-8" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Coxinha da asa de frango a granel</h3>
-      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 14,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 14,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-8" aria-expanded="false" aria-label="Detalhes de Coxinha da asa de frango a granel">Detalhes</button><button data-add="8" type="button" aria-label="Adicionar Coxinha da asa de frango a granel">Adicionar</button></div>
@@ -130,7 +131,7 @@
     </div>
     <div class="product-back" id="details-9" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Linguiça toscana Seara a granel</h3>
-      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 15,29</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 15,29</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-9" aria-expanded="false" aria-label="Detalhes de Linguiça toscana Seara a granel">Detalhes</button><button data-add="9" type="button" aria-label="Adicionar Linguiça toscana Seara a granel">Adicionar</button></div>
@@ -142,7 +143,7 @@
     </div>
     <div class="product-back" id="details-10" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Linguiça calabresa defumada Seara a granel</h3>
-      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 18,59</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 18,59</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-10" aria-expanded="false" aria-label="Detalhes de Linguiça calabresa defumada Seara a granel">Detalhes</button><button data-add="10" type="button" aria-label="Adicionar Linguiça calabresa defumada Seara a granel">Adicionar</button></div>
@@ -154,7 +155,7 @@
     </div>
     <div class="product-back" id="details-11" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Margarina Qualy  tradicional 500 g</h3>
-      <dl><dt>Corredor</dt><dd>Margarina</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 4,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Margarina</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 4,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-11" aria-expanded="false" aria-label="Detalhes de Margarina Qualy  tradicional 500 g">Detalhes</button><button data-add="11" type="button" aria-label="Adicionar Margarina Qualy  tradicional 500 g">Adicionar</button></div>
@@ -166,7 +167,7 @@
     </div>
     <div class="product-back" id="details-12" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Arroz branco  Blue Ville tipo 1 5 kg</h3>
-      <dl><dt>Corredor</dt><dd>Graos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 22,98</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Graos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 22,98</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-12" aria-expanded="false" aria-label="Detalhes de Arroz branco  Blue Ville tipo 1 5 kg">Detalhes</button><button data-add="12" type="button" aria-label="Adicionar Arroz branco  Blue Ville tipo 1 5 kg">Adicionar</button></div>
@@ -178,7 +179,7 @@
     </div>
     <div class="product-back" id="details-13" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Azeite de oliva Gallo clássico extra virgem vidro 500 ml</h3>
-      <dl><dt>Corredor</dt><dd>Temperos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 19,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Temperos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 19,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-13" aria-expanded="false" aria-label="Detalhes de Azeite de oliva Gallo clássico extra virgem vidro 500 ml">Detalhes</button><button data-add="13" type="button" aria-label="Adicionar Azeite de oliva Gallo clássico extra virgem vidro 500 ml">Adicionar</button></div>
@@ -190,7 +191,7 @@
     </div>
     <div class="product-back" id="details-14" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Leite condensado Moça semidesnatado TP 395 g</h3>
-      <dl><dt>Corredor</dt><dd>Doces</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 4,69</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Doces</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 4,69</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-14" aria-expanded="false" aria-label="Detalhes de Leite condensado Moça semidesnatado TP 395 g">Detalhes</button><button data-add="14" type="button" aria-label="Adicionar Leite condensado Moça semidesnatado TP 395 g">Adicionar</button></div>
@@ -202,7 +203,7 @@
     </div>
     <div class="product-back" id="details-15" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Chocolate em tablete Lacta sabores 90 g</h3>
-      <dl><dt>Corredor</dt><dd>Doces</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 4,19</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Doces</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 4,19</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-15" aria-expanded="false" aria-label="Detalhes de Chocolate em tablete Lacta sabores 90 g">Detalhes</button><button data-add="15" type="button" aria-label="Adicionar Chocolate em tablete Lacta sabores 90 g">Adicionar</button></div>
@@ -214,7 +215,7 @@
     </div>
     <div class="product-back" id="details-16" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Chocolate Lindt Lindor Milk ou Swiss Classic 100 g</h3>
-      <dl><dt>Corredor</dt><dd>Doces</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 19,90</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Doces</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 19,90</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-16" aria-expanded="false" aria-label="Detalhes de Chocolate Lindt Lindor Milk ou Swiss Classic 100 g">Detalhes</button><button data-add="16" type="button" aria-label="Adicionar Chocolate Lindt Lindor Milk ou Swiss Classic 100 g">Adicionar</button></div>
@@ -226,7 +227,7 @@
     </div>
     <div class="product-back" id="details-17" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Refrigerante H2OH! sabores pet 1,5 L</h3>
-      <dl><dt>Corredor</dt><dd>Bebidas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 4,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Bebidas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 4,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-17" aria-expanded="false" aria-label="Detalhes de Refrigerante H2OH! sabores pet 1,5 L">Detalhes</button><button data-add="17" type="button" aria-label="Adicionar Refrigerante H2OH! sabores pet 1,5 L">Adicionar</button></div>
@@ -238,7 +239,7 @@
     </div>
     <div class="product-back" id="details-18" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Cerveja Bohemia puro malte lata 350 ml</h3>
-      <dl><dt>Corredor</dt><dd>Bebidas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 2,49</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Bebidas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 2,49</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-18" aria-expanded="false" aria-label="Detalhes de Cerveja Bohemia puro malte lata 350 ml">Detalhes</button><button data-add="18" type="button" aria-label="Adicionar Cerveja Bohemia puro malte lata 350 ml">Adicionar</button></div>
@@ -250,7 +251,7 @@
     </div>
     <div class="product-back" id="details-19" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Vinho Espumante Casa Perini moscatel branco 750 ml</h3>
-      <dl><dt>Corredor</dt><dd>Bebidas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 46,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Bebidas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 46,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-19" aria-expanded="false" aria-label="Detalhes de Vinho Espumante Casa Perini moscatel branco 750 ml">Detalhes</button><button data-add="19" type="button" aria-label="Adicionar Vinho Espumante Casa Perini moscatel branco 750 ml">Adicionar</button></div>
@@ -262,7 +263,7 @@
     </div>
     <div class="product-back" id="details-20" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Vinho Espumante Salton moscatel branco 750 ml</h3>
-      <dl><dt>Corredor</dt><dd>Bebidas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 29,90</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Bebidas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 29,90</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-20" aria-expanded="false" aria-label="Detalhes de Vinho Espumante Salton moscatel branco 750 ml">Detalhes</button><button data-add="20" type="button" aria-label="Adicionar Vinho Espumante Salton moscatel branco 750 ml">Adicionar</button></div>
@@ -274,7 +275,7 @@
     </div>
     <div class="product-back" id="details-21" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Vinho Salton Intenso merlot tinto 750 ml</h3>
-      <dl><dt>Corredor</dt><dd>Bebidas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 31,90</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Bebidas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 31,90</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-21" aria-expanded="false" aria-label="Detalhes de Vinho Salton Intenso merlot tinto 750 ml">Detalhes</button><button data-add="21" type="button" aria-label="Adicionar Vinho Salton Intenso merlot tinto 750 ml">Adicionar</button></div>
@@ -286,7 +287,7 @@
     </div>
     <div class="product-back" id="details-22" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Vinho Frisante Mioranza suave rosé 750 ml</h3>
-      <dl><dt>Corredor</dt><dd>Bebidas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 19,90</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Bebidas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 19,90</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-22" aria-expanded="false" aria-label="Detalhes de Vinho Frisante Mioranza suave rosé 750 ml">Detalhes</button><button data-add="22" type="button" aria-label="Adicionar Vinho Frisante Mioranza suave rosé 750 ml">Adicionar</button></div>
@@ -298,7 +299,7 @@
     </div>
     <div class="product-back" id="details-23" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Vinho Frances Bois Mirail Rouge tinto 750 ml</h3>
-      <dl><dt>Corredor</dt><dd>Bebidas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 31,90</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Bebidas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 31,90</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-23" aria-expanded="false" aria-label="Detalhes de Vinho Frances Bois Mirail Rouge tinto 750 ml">Detalhes</button><button data-add="23" type="button" aria-label="Adicionar Vinho Frances Bois Mirail Rouge tinto 750 ml">Adicionar</button></div>
@@ -310,7 +311,7 @@
     </div>
     <div class="product-back" id="details-24" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Vinho Chileno Tres Toros cabernet sauvignon tinto 750 ml</h3>
-      <dl><dt>Corredor</dt><dd>Bebidas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 29,90</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Bebidas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 29,90</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-24" aria-expanded="false" aria-label="Detalhes de Vinho Chileno Tres Toros cabernet sauvignon tinto 750 ml">Detalhes</button><button data-add="24" type="button" aria-label="Adicionar Vinho Chileno Tres Toros cabernet sauvignon tinto 750 ml">Adicionar</button></div>
@@ -322,7 +323,7 @@
     </div>
     <div class="product-back" id="details-25" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Vinho Português Terra Mãe tinto 750 ml</h3>
-      <dl><dt>Corredor</dt><dd>Bebidas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 30,90</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Bebidas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 30,90</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-25" aria-expanded="false" aria-label="Detalhes de Vinho Português Terra Mãe tinto 750 ml">Detalhes</button><button data-add="25" type="button" aria-label="Adicionar Vinho Português Terra Mãe tinto 750 ml">Adicionar</button></div>
@@ -334,7 +335,7 @@
     </div>
     <div class="product-back" id="details-26" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Kit enxaguante bucal Colgate Plax Total 12 500 ml + Plax 250 ml</h3>
-      <dl><dt>Corredor</dt><dd>Higiene e limpeza</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 16,69</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Higiene e limpeza</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 16,69</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-26" aria-expanded="false" aria-label="Detalhes de Kit enxaguante bucal Colgate Plax Total 12 500 ml + Plax 250 ml">Detalhes</button><button data-add="26" type="button" aria-label="Adicionar Kit enxaguante bucal Colgate Plax Total 12 500 ml + Plax 250 ml">Adicionar</button></div>
@@ -346,7 +347,7 @@
     </div>
     <div class="product-back" id="details-27" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Kit toalha umedecida Johnson’s c/ 48 unidades Leve 4 Pague 3</h3>
-      <dl><dt>Corredor</dt><dd>Higiene e limpeza</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 32,89</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Higiene e limpeza</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 32,89</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-27" aria-expanded="false" aria-label="Detalhes de Kit toalha umedecida Johnson’s c/ 48 unidades Leve 4 Pague 3">Detalhes</button><button data-add="27" type="button" aria-label="Adicionar Kit toalha umedecida Johnson’s c/ 48 unidades Leve 4 Pague 3">Adicionar</button></div>
@@ -358,7 +359,7 @@
     </div>
     <div class="product-back" id="details-28" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Lava roupas concentrado Ariel fragrâncias 1,2 L</h3>
-      <dl><dt>Corredor</dt><dd>Higiene e limpeza</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 17,90</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Higiene e limpeza</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 17,90</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-28" aria-expanded="false" aria-label="Detalhes de Lava roupas concentrado Ariel fragrâncias 1,2 L">Detalhes</button><button data-add="28" type="button" aria-label="Adicionar Lava roupas concentrado Ariel fragrâncias 1,2 L">Adicionar</button></div>
@@ -370,7 +371,7 @@
     </div>
     <div class="product-back" id="details-29" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Limpador Veja Gold multiuso original 500 ml com 10% de desconto</h3>
-      <dl><dt>Corredor</dt><dd>Higiene e limpeza</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 2,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Higiene e limpeza</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 2,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-29" aria-expanded="false" aria-label="Detalhes de Limpador Veja Gold multiuso original 500 ml com 10% de desconto">Detalhes</button><button data-add="29" type="button" aria-label="Adicionar Limpador Veja Gold multiuso original 500 ml com 10% de desconto">Adicionar</button></div>
@@ -382,7 +383,7 @@
     </div>
     <div class="product-back" id="details-30" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Papel higiênico Neve folha dupla ou tripla 20/30 metros com 4 unidades</h3>
-      <dl><dt>Corredor</dt><dd>Higiene e limpeza</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 6,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Higiene e limpeza</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 6,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-30" aria-expanded="false" aria-label="Detalhes de Papel higiênico Neve folha dupla ou tripla 20/30 metros com 4 unidades">Detalhes</button><button data-add="30" type="button" aria-label="Adicionar Papel higiênico Neve folha dupla ou tripla 20/30 metros com 4 unidades">Adicionar</button></div>
@@ -394,7 +395,7 @@
     </div>
     <div class="product-back" id="details-31" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Abobrinha italiana kg</h3>
-      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 1,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 1,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-31" aria-expanded="false" aria-label="Detalhes de Abobrinha italiana kg">Detalhes</button><button data-add="31" type="button" aria-label="Adicionar Abobrinha italiana kg">Adicionar</button></div>
@@ -406,7 +407,7 @@
     </div>
     <div class="product-back" id="details-32" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Alho Roxo cada 100g</h3>
-      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 2,89</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 2,89</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-32" aria-expanded="false" aria-label="Detalhes de Alho Roxo cada 100g">Detalhes</button><button data-add="32" type="button" aria-label="Adicionar Alho Roxo cada 100g">Adicionar</button></div>
@@ -418,7 +419,7 @@
     </div>
     <div class="product-back" id="details-33" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Batata doce rosada kg</h3>
-      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 1,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 1,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-33" aria-expanded="false" aria-label="Detalhes de Batata doce rosada kg">Detalhes</button><button data-add="33" type="button" aria-label="Adicionar Batata doce rosada kg">Adicionar</button></div>
@@ -430,7 +431,7 @@
     </div>
     <div class="product-back" id="details-34" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Berinjela kg</h3>
-      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 3,89</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 3,89</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-34" aria-expanded="false" aria-label="Detalhes de Berinjela kg">Detalhes</button><button data-add="34" type="button" aria-label="Adicionar Berinjela kg">Adicionar</button></div>
@@ -442,7 +443,7 @@
     </div>
     <div class="product-back" id="details-35" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Cebola kg</h3>
-      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 4,49</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 4,49</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-35" aria-expanded="false" aria-label="Detalhes de Cebola kg">Detalhes</button><button data-add="35" type="button" aria-label="Adicionar Cebola kg">Adicionar</button></div>
@@ -454,7 +455,7 @@
     </div>
     <div class="product-back" id="details-36" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Cenoura kg</h3>
-      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 2,29</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 2,29</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-36" aria-expanded="false" aria-label="Detalhes de Cenoura kg">Detalhes</button><button data-add="36" type="button" aria-label="Adicionar Cenoura kg">Adicionar</button></div>
@@ -466,7 +467,7 @@
     </div>
     <div class="product-back" id="details-37" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Mandioquinha kg</h3>
-      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 6,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 6,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-37" aria-expanded="false" aria-label="Detalhes de Mandioquinha kg">Detalhes</button><button data-add="37" type="button" aria-label="Adicionar Mandioquinha kg">Adicionar</button></div>
@@ -478,7 +479,7 @@
     </div>
     <div class="product-back" id="details-38" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Pepino japonês kg</h3>
-      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 2,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 2,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-38" aria-expanded="false" aria-label="Detalhes de Pepino japonês kg">Detalhes</button><button data-add="38" type="button" aria-label="Adicionar Pepino japonês kg">Adicionar</button></div>
@@ -490,7 +491,7 @@
     </div>
     <div class="product-back" id="details-39" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Pimentão verde kg</h3>
-      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 3,79</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 3,79</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-39" aria-expanded="false" aria-label="Detalhes de Pimentão verde kg">Detalhes</button><button data-add="39" type="button" aria-label="Adicionar Pimentão verde kg">Adicionar</button></div>
@@ -502,7 +503,7 @@
     </div>
     <div class="product-back" id="details-40" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Tomate carmem kg</h3>
-      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 3,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 3,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-40" aria-expanded="false" aria-label="Detalhes de Tomate carmem kg">Detalhes</button><button data-add="40" type="button" aria-label="Adicionar Tomate carmem kg">Adicionar</button></div>
@@ -514,7 +515,7 @@
     </div>
     <div class="product-back" id="details-41" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Tomate Grape Mel Trebeschi 180 g</h3>
-      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 2,39</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 2,39</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-41" aria-expanded="false" aria-label="Detalhes de Tomate Grape Mel Trebeschi 180 g">Detalhes</button><button data-add="41" type="button" aria-label="Adicionar Tomate Grape Mel Trebeschi 180 g">Adicionar</button></div>
@@ -526,7 +527,7 @@
     </div>
     <div class="product-back" id="details-42" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Manga tommy kg</h3>
-      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 3,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 3,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-42" aria-expanded="false" aria-label="Detalhes de Manga tommy kg">Detalhes</button><button data-add="42" type="button" aria-label="Adicionar Manga tommy kg">Adicionar</button></div>
@@ -538,7 +539,7 @@
     </div>
     <div class="product-back" id="details-43" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Maracujá azedo kg</h3>
-      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 5,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 5,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-43" aria-expanded="false" aria-label="Detalhes de Maracujá azedo kg">Detalhes</button><button data-add="43" type="button" aria-label="Adicionar Maracujá azedo kg">Adicionar</button></div>
@@ -550,7 +551,7 @@
     </div>
     <div class="product-back" id="details-44" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Mexerica ponkan kg</h3>
-      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 2,89</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 2,89</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-44" aria-expanded="false" aria-label="Detalhes de Mexerica ponkan kg">Detalhes</button><button data-add="44" type="button" aria-label="Adicionar Mexerica ponkan kg">Adicionar</button></div>
@@ -562,7 +563,7 @@
     </div>
     <div class="product-back" id="details-45" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Pera williams kg</h3>
-      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 3,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 3,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-45" aria-expanded="false" aria-label="Detalhes de Pera williams kg">Detalhes</button><button data-add="45" type="button" aria-label="Adicionar Pera williams kg">Adicionar</button></div>
@@ -574,7 +575,7 @@
     </div>
     <div class="product-back" id="details-46" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Uva branca bandeja 500 g</h3>
-      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 5,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 5,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-46" aria-expanded="false" aria-label="Detalhes de Uva branca bandeja 500 g">Detalhes</button><button data-add="46" type="button" aria-label="Adicionar Uva branca bandeja 500 g">Adicionar</button></div>
@@ -586,7 +587,7 @@
     </div>
     <div class="product-back" id="details-47" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Uva preta bandeja 500 g</h3>
-      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 6,49</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 6,49</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-47" aria-expanded="false" aria-label="Detalhes de Uva preta bandeja 500 g">Detalhes</button><button data-add="47" type="button" aria-label="Adicionar Uva preta bandeja 500 g">Adicionar</button></div>
@@ -598,7 +599,7 @@
     </div>
     <div class="product-back" id="details-48" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Abacate kg</h3>
-      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 4,59</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 4,59</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-48" aria-expanded="false" aria-label="Detalhes de Abacate kg">Detalhes</button><button data-add="48" type="button" aria-label="Adicionar Abacate kg">Adicionar</button></div>
@@ -610,7 +611,7 @@
     </div>
     <div class="product-back" id="details-49" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Caqui fuyu kg</h3>
-      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 4,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 4,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-49" aria-expanded="false" aria-label="Detalhes de Caqui fuyu kg">Detalhes</button><button data-add="49" type="button" aria-label="Adicionar Caqui fuyu kg">Adicionar</button></div>
@@ -622,7 +623,7 @@
     </div>
     <div class="product-back" id="details-50" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Goiaba vermelha kg</h3>
-      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 3,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 3,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-50" aria-expanded="false" aria-label="Detalhes de Goiaba vermelha kg">Detalhes</button><button data-add="50" type="button" aria-label="Adicionar Goiaba vermelha kg">Adicionar</button></div>
@@ -634,7 +635,7 @@
     </div>
     <div class="product-back" id="details-51" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Laranja pera kg</h3>
-      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 2,79</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 2,79</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-51" aria-expanded="false" aria-label="Detalhes de Laranja pera kg">Detalhes</button><button data-add="51" type="button" aria-label="Adicionar Laranja pera kg">Adicionar</button></div>
@@ -646,7 +647,7 @@
     </div>
     <div class="product-back" id="details-52" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Limão taiti kg</h3>
-      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 1,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 1,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-52" aria-expanded="false" aria-label="Detalhes de Limão taiti kg">Detalhes</button><button data-add="52" type="button" aria-label="Adicionar Limão taiti kg">Adicionar</button></div>
@@ -658,7 +659,7 @@
     </div>
     <div class="product-back" id="details-53" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Maçã Fuji kg</h3>
-      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 4,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 4,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-53" aria-expanded="false" aria-label="Detalhes de Maçã Fuji kg">Detalhes</button><button data-add="53" type="button" aria-label="Adicionar Maçã Fuji kg">Adicionar</button></div>
@@ -670,7 +671,7 @@
     </div>
     <div class="product-back" id="details-54" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Maçã Senninha pacote 1kg</h3>
-      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 4,49</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 4,49</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-54" aria-expanded="false" aria-label="Detalhes de Maçã Senninha pacote 1kg">Detalhes</button><button data-add="54" type="button" aria-label="Adicionar Maçã Senninha pacote 1kg">Adicionar</button></div>
@@ -682,7 +683,7 @@
     </div>
     <div class="product-back" id="details-55" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Mamão papaya unid</h3>
-      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 2,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 2,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-55" aria-expanded="false" aria-label="Detalhes de Mamão papaya unid">Detalhes</button><button data-add="55" type="button" aria-label="Adicionar Mamão papaya unid">Adicionar</button></div>
@@ -694,7 +695,7 @@
     </div>
     <div class="product-back" id="details-56" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Abacaxi pérola unid.</h3>
-      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 5,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 5,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-56" aria-expanded="false" aria-label="Detalhes de Abacaxi pérola unid.">Detalhes</button><button data-add="56" type="button" aria-label="Adicionar Abacaxi pérola unid.">Adicionar</button></div>
@@ -706,7 +707,7 @@
     </div>
     <div class="product-back" id="details-57" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Tilápia inteira fresca kg</h3>
-      <dl><dt>Corredor</dt><dd>Peixe e derivados</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 17,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Peixe e derivados</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 17,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-57" aria-expanded="false" aria-label="Detalhes de Tilápia inteira fresca kg">Detalhes</button><button data-add="57" type="button" aria-label="Adicionar Tilápia inteira fresca kg">Adicionar</button></div>
@@ -718,7 +719,7 @@
     </div>
     <div class="product-back" id="details-58" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Tambaqui de cativeiro inteiro fresco kg</h3>
-      <dl><dt>Corredor</dt><dd>Peixe e derivados</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 21,79</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Peixe e derivados</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 21,79</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-58" aria-expanded="false" aria-label="Detalhes de Tambaqui de cativeiro inteiro fresco kg">Detalhes</button><button data-add="58" type="button" aria-label="Adicionar Tambaqui de cativeiro inteiro fresco kg">Adicionar</button></div>
@@ -730,7 +731,7 @@
     </div>
     <div class="product-back" id="details-59" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Pintado de cativeiro inteiro fresco kg</h3>
-      <dl><dt>Corredor</dt><dd>Peixe e derivados</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 28,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Peixe e derivados</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 28,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-59" aria-expanded="false" aria-label="Detalhes de Pintado de cativeiro inteiro fresco kg">Detalhes</button><button data-add="59" type="button" aria-label="Adicionar Pintado de cativeiro inteiro fresco kg">Adicionar</button></div>
@@ -742,11 +743,21 @@
     </div>
     <div class="product-back" id="details-60" inert aria-hidden="true">
       <p class="meta">Ficha do encarte</p><h3>Camarão Oceani descascado cozido congelado 400 g</h3>
-      <dl><dt>Corredor</dt><dd>Peixe e derivados</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 39,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+      <dl><dt>Corredor</dt><dd>Peixe e derivados</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 39,99</dd><dt>Frescor e selos</dt><dd>Sem ficha de lote ou certificação no acervo</dd></dl><table class="nutrition"><caption>Nutrição por porção</caption><tbody><tr><th scope="row">Energia</th><td>—</td></tr><tr><th scope="row">Sódio</th><td>—</td></tr></tbody></table><small>Dados indisponíveis. Consulte o rótulo.</small>
     </div>
   </div>
   <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-60" aria-expanded="false" aria-label="Detalhes de Camarão Oceani descascado cozido congelado 400 g">Detalhes</button><button data-add="60" type="button" aria-label="Adicionar Camarão Oceani descascado cozido congelado 400 g">Adicionar</button></div>
-</article></div></section><dialog aria-labelledby="cart-title" id="cart"><form method="dialog"><button class="secondary">Fechar</button></form><h2 id="cart-title">Seu carrinho</h2><ul id="items"></ul><p><strong>Subtotal </strong><output id="subtotal" aria-live="polite"></output></p><p class="muted">Simulação com os preços do catálogo original. Cada adição corresponde à unidade anunciada.</p></dialog><p id="notice" class="muted" role="status"></p></main>
+</article></div></section><dialog aria-labelledby="cart-title" id="cart"><form method="dialog"><button class="secondary">Fechar</button></form><h2 id="cart-title">Seu carrinho</h2><ul id="items"></ul><p><strong>Subtotal </strong><output id="subtotal" aria-live="polite"></output></p><section class="combos" aria-labelledby="combo-title">
+  <h3 id="combo-title">Planejar uma receita</h3>
+  <label>Combo <select id="recipe"><option value="0">Vinagrete</option><option value="1">Frango com arroz</option></select></label>
+  <label>Porções <input id="servings" type="number" value="4" min="1" max="24"></label>
+  <output id="recipe-total" aria-live="polite"></output><button id="add-combo" type="button">Adicionar unidades do combo</button>
+</section>
+<button id="checkout" type="button">Finalizar simulação</button>
+<section id="receipt" hidden aria-labelledby="receipt-title"><h3 id="receipt-title">Cupom demonstrativo</h3><pre id="receipt-body"></pre></section>
+<p id="checkout-status" role="status"></p>
+<p class="muted">Simulação com os preços do catálogo original. Cada adição corresponde à unidade anunciada.</p></dialog><p id="notice" class="muted" role="status"></p></main>
   <footer><div class="wrap">Catálogo demonstrativo · <a href="./Projeto/index.html">Versão original</a></div></footer>
+  <canvas id="market-trail" aria-hidden="true"></canvas>
 </body>
 </html>
