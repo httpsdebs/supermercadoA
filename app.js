@@ -373,10 +373,26 @@ function renderCart() {
   }
 }
 grid.addEventListener("click", event => {
+  const detail = event.target.closest("[data-details]");
+  if (detail) {
+    const card = detail.closest(".card");
+    const flipped = card.classList.toggle("is-flipped");
+    const product = products[card.dataset.product];
+    detail.textContent = flipped ? "Voltar" : "Detalhes";
+    detail.setAttribute("aria-label", (flipped ? "Fechar detalhes de " : "Detalhes de ") + product.name);
+    detail.setAttribute("aria-expanded", String(flipped));
+    for (const [selector, visible] of [[".product-front", !flipped], [".product-back", flipped]]) {
+      const face = card.querySelector(selector);
+      face.inert = !visible;
+      face.setAttribute("aria-hidden", String(!visible));
+    }
+    return;
+  }
   const control = event.target.closest("[data-add]");
   if (!control) return;
   const id = Number(control.dataset.add);
   adjust(id, 1);
+  flyToCart(control.closest(".card"));
   const notice = document.querySelector("#notice");
   notice.textContent = products[id].name + " adicionado ao carrinho.";
   clearTimeout(noticeTimer);
@@ -391,3 +407,51 @@ search.addEventListener("input", filter);
 category.addEventListener("change", filter);
 filter();
 renderCart();
+
+const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
+const cartButton = document.querySelector("#open-cart");
+const badge = document.querySelector("#cart-count");
+const flights = new Set();
+let pulse;
+reduceMotion.addEventListener("change", () => {
+  if (!reduceMotion.matches) return;
+  for (const flight of flights) flight.cancel();
+  pulse?.cancel();
+});
+function flyToCart(card) {
+  if (reduceMotion.matches || flights.size >= 8) return;
+  const source = card.querySelector("img");
+  const from = (card.classList.contains("is-flipped") ? card : source).getBoundingClientRect();
+  const destination = cartButton.getBoundingClientRect();
+  const flyer = source.cloneNode();
+  flyer.removeAttribute("loading");
+  flyer.className = "cart-flight";
+  flyer.setAttribute("aria-hidden", "true");
+  const size = Math.min(88, from.width, from.height);
+  const x = from.left + from.width / 2;
+  const y = Math.max(12, Math.min(innerHeight - 12, from.top + from.height / 2));
+  const targetX = Math.max(12, Math.min(innerWidth - 12, destination.left + destination.width / 2));
+  const targetY = Math.max(12, Math.min(innerHeight - 12, destination.top + destination.height / 2));
+  Object.assign(flyer.style, { width:size + "px", height:size + "px", left:(x - size / 2) + "px", top:(y - size / 2) + "px" });
+  document.body.append(flyer);
+  const dx = targetX - x;
+  const dy = targetY - y;
+  const arc = Math.min(115, innerHeight * .16);
+  const flight = flyer.animate([
+    { transform:"translate(0,0) scale(1)", offset:0 },
+    { transform:`translate(${dx * .22}px,${dy * .18 - arc}px) rotate(-16deg) scale(.94)`, offset:.35 },
+    { transform:`translate(${dx * .82}px,${dy * .75 - arc * .48}px) rotate(12deg) scale(.48)`, offset:.72 },
+    { transform:`translate(${dx}px,${dy}px) scale(.09)`, opacity:0, offset:1 }
+  ], { duration:650, easing:"cubic-bezier(.21,.75,.39,1)" });
+  flights.add(flight);
+  function clean() { flights.delete(flight); flyer.remove(); }
+  flight.oncancel = clean;
+  flight.onfinish = () => {
+    clean();
+    pulse?.cancel();
+    pulse = badge.animate([
+      { transform:"scale(1)" }, { transform:"scale(1.48)" },
+      { transform:"scale(.86)" }, { transform:"scale(1.12)" }, { transform:"scale(1)" }
+    ], { duration:410, easing:"ease-out" });
+  };
+}

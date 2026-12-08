@@ -9,8 +9,744 @@
   <script src="./app.js" defer></script>
 </head>
 <body>
-  <header class="top"><div class="wrap nav"><a class="brand" href="./">Supermercado A</a><nav aria-label="Navegação principal"><a href="#ofertas">Corredores</a><a href="./Projeto/contato.html">Contato</a><button type="button" id="open-cart">Carrinho <span id="cart-count">(0)</span></button></nav></div></header>
-  <main class="wrap"><section class="hero" aria-labelledby="title"><p class="kicker">Mercado digital</p><h1 id="title">Supermercado A</h1><p>Busque suas ofertas, explore os corredores e monte seu carrinho.</p><div><a class="button" href="#ofertas">Ver ofertas</a></div></section><section class="section" id="ofertas"><h2>Ofertas por corredor</h2><div class="controls"><label>Buscar produtos<input id="search" type="search" autocomplete="off"></label><label>Corredor<select id="category"><option value="">Todos</option><option value="Carnes e Frangos">Carnes e Frangos</option><option value="Margarina">Margarina</option><option value="Graos">Graos</option><option value="Temperos">Temperos</option><option value="Doces">Doces</option><option value="Bebidas">Bebidas</option><option value="Higiene e limpeza">Higiene e limpeza</option><option value="Verduras e Legumes">Verduras e Legumes</option><option value="Frutas">Frutas</option><option value="Peixe e derivados">Peixe e derivados</option></select></label></div><p id="count" role="status"></p><div class="grid"><article class="card" data-product="0"><img src="./Projeto/imagens/img1.png" alt="" loading="lazy"><div class="pad"><p class="meta">Carnes e Frangos</p><h3>Picanha Friboi tradicional peça a vácuo</h3><p><strong>kg R$ 57,99</strong></p><button data-add="0" type="button" aria-label="Adicionar Picanha Friboi tradicional peça a vácuo">Adicionar</button></div></article><article class="card" data-product="1"><img src="./Projeto/imagens/img2.png" alt="" loading="lazy"><div class="pad"><p class="meta">Carnes e Frangos</p><h3>Fraldinha Friboi peça kg</h3><p><strong>kg R$ 36,99</strong></p><button data-add="1" type="button" aria-label="Adicionar Fraldinha Friboi peça kg">Adicionar</button></div></article><article class="card" data-product="2"><img src="./Projeto/imagens/img3.png" alt="" loading="lazy"><div class="pad"><p class="meta">Carnes e Frangos</p><h3>Contrafilé pedaço</h3><p><strong>kg R$ 41,99</strong></p><button data-add="2" type="button" aria-label="Adicionar Contrafilé pedaço">Adicionar</button></div></article><article class="card" data-product="3"><img src="./Projeto/imagens/img4.png" alt="" loading="lazy"><div class="pad"><p class="meta">Carnes e Frangos</p><h3>Paleta de cordeiro Do Chef congelada peça</h3><p><strong>kg R$ 45,99</strong></p><button data-add="3" type="button" aria-label="Adicionar Paleta de cordeiro Do Chef congelada peça">Adicionar</button></div></article><article class="card" data-product="4"><img src="./Projeto/imagens/img5.png" alt="" loading="lazy"><div class="pad"><p class="meta">Carnes e Frangos</p><h3>Cupim Friboi pedaço</h3><p><strong>kg R$ 36,99</strong></p><button data-add="4" type="button" aria-label="Adicionar Cupim Friboi pedaço">Adicionar</button></div></article><article class="card" data-product="5"><img src="./Projeto/imagens/img6.png" alt="" loading="lazy"><div class="pad"><p class="meta">Carnes e Frangos</p><h3>Picanha suína Pamplona temperada resfriada peça</h3><p><strong>kg R$ 26,99</strong></p><button data-add="5" type="button" aria-label="Adicionar Picanha suína Pamplona temperada resfriada peça">Adicionar</button></div></article><article class="card" data-product="6"><img src="./Projeto/imagens/img7.png" alt="" loading="lazy"><div class="pad"><p class="meta">Carnes e Frangos</p><h3>Costela suína Perdigão a granel</h3><p><strong>kg R$ 21,99</strong></p><button data-add="6" type="button" aria-label="Adicionar Costela suína Perdigão a granel">Adicionar</button></div></article><article class="card" data-product="7"><img src="./Projeto/imagens/img8.png" alt="" loading="lazy"><div class="pad"><p class="meta">Carnes e Frangos</p><h3>Bisteca suína Sadia a granel</h3><p><strong>kg R$ 17,99</strong></p><button data-add="7" type="button" aria-label="Adicionar Bisteca suína Sadia a granel">Adicionar</button></div></article><article class="card" data-product="8"><img src="./Projeto/imagens/img9.png" alt="" loading="lazy"><div class="pad"><p class="meta">Carnes e Frangos</p><h3>Coxinha da asa de frango a granel</h3><p><strong>kg R$ 14,99</strong></p><button data-add="8" type="button" aria-label="Adicionar Coxinha da asa de frango a granel">Adicionar</button></div></article><article class="card" data-product="9"><img src="./Projeto/imagens/img10.png" alt="" loading="lazy"><div class="pad"><p class="meta">Carnes e Frangos</p><h3>Linguiça toscana Seara a granel</h3><p><strong>kg R$ 15,29</strong></p><button data-add="9" type="button" aria-label="Adicionar Linguiça toscana Seara a granel">Adicionar</button></div></article><article class="card" data-product="10"><img src="./Projeto/imagens/img11.png" alt="" loading="lazy"><div class="pad"><p class="meta">Carnes e Frangos</p><h3>Linguiça calabresa defumada Seara a granel</h3><p><strong>kg R$ 18,59</strong></p><button data-add="10" type="button" aria-label="Adicionar Linguiça calabresa defumada Seara a granel">Adicionar</button></div></article><article class="card" data-product="11"><img src="./Projeto/imagens/img12.png" alt="" loading="lazy"><div class="pad"><p class="meta">Margarina</p><h3>Margarina Qualy  tradicional 500 g</h3><p><strong>R$ 4,99</strong></p><button data-add="11" type="button" aria-label="Adicionar Margarina Qualy  tradicional 500 g">Adicionar</button></div></article><article class="card" data-product="12"><img src="./Projeto/imagens/img13.png" alt="" loading="lazy"><div class="pad"><p class="meta">Graos</p><h3>Arroz branco  Blue Ville tipo 1 5 kg</h3><p><strong>R$ 22,98</strong></p><button data-add="12" type="button" aria-label="Adicionar Arroz branco  Blue Ville tipo 1 5 kg">Adicionar</button></div></article><article class="card" data-product="13"><img src="./Projeto/imagens/img14.png" alt="" loading="lazy"><div class="pad"><p class="meta">Temperos</p><h3>Azeite de oliva Gallo clássico extra virgem vidro 500 ml</h3><p><strong>R$ 19,99</strong></p><button data-add="13" type="button" aria-label="Adicionar Azeite de oliva Gallo clássico extra virgem vidro 500 ml">Adicionar</button></div></article><article class="card" data-product="14"><img src="./Projeto/imagens/img15.png" alt="" loading="lazy"><div class="pad"><p class="meta">Doces</p><h3>Leite condensado Moça semidesnatado TP 395 g</h3><p><strong>R$ 4,69</strong></p><button data-add="14" type="button" aria-label="Adicionar Leite condensado Moça semidesnatado TP 395 g">Adicionar</button></div></article><article class="card" data-product="15"><img src="./Projeto/imagens/img16.png" alt="" loading="lazy"><div class="pad"><p class="meta">Doces</p><h3>Chocolate em tablete Lacta sabores 90 g</h3><p><strong>R$ 4,19</strong></p><button data-add="15" type="button" aria-label="Adicionar Chocolate em tablete Lacta sabores 90 g">Adicionar</button></div></article><article class="card" data-product="16"><img src="./Projeto/imagens/img17.png" alt="" loading="lazy"><div class="pad"><p class="meta">Doces</p><h3>Chocolate Lindt Lindor Milk ou Swiss Classic 100 g</h3><p><strong>R$ 19,90</strong></p><button data-add="16" type="button" aria-label="Adicionar Chocolate Lindt Lindor Milk ou Swiss Classic 100 g">Adicionar</button></div></article><article class="card" data-product="17"><img src="./Projeto/imagens/img18.png" alt="" loading="lazy"><div class="pad"><p class="meta">Bebidas</p><h3>Refrigerante H2OH! sabores pet 1,5 L</h3><p><strong>R$ 4,99</strong></p><button data-add="17" type="button" aria-label="Adicionar Refrigerante H2OH! sabores pet 1,5 L">Adicionar</button></div></article><article class="card" data-product="18"><img src="./Projeto/imagens/img19.png" alt="" loading="lazy"><div class="pad"><p class="meta">Bebidas</p><h3>Cerveja Bohemia puro malte lata 350 ml</h3><p><strong>R$ 2,49</strong></p><button data-add="18" type="button" aria-label="Adicionar Cerveja Bohemia puro malte lata 350 ml">Adicionar</button></div></article><article class="card" data-product="19"><img src="./Projeto/imagens/img20.png" alt="" loading="lazy"><div class="pad"><p class="meta">Bebidas</p><h3>Vinho Espumante Casa Perini moscatel branco 750 ml</h3><p><strong>R$ 46,99</strong></p><button data-add="19" type="button" aria-label="Adicionar Vinho Espumante Casa Perini moscatel branco 750 ml">Adicionar</button></div></article><article class="card" data-product="20"><img src="./Projeto/imagens/img21.png" alt="" loading="lazy"><div class="pad"><p class="meta">Bebidas</p><h3>Vinho Espumante Salton moscatel branco 750 ml</h3><p><strong>R$ 29,90</strong></p><button data-add="20" type="button" aria-label="Adicionar Vinho Espumante Salton moscatel branco 750 ml">Adicionar</button></div></article><article class="card" data-product="21"><img src="./Projeto/imagens/img22.png" alt="" loading="lazy"><div class="pad"><p class="meta">Bebidas</p><h3>Vinho Salton Intenso merlot tinto 750 ml</h3><p><strong>R$ 31,90</strong></p><button data-add="21" type="button" aria-label="Adicionar Vinho Salton Intenso merlot tinto 750 ml">Adicionar</button></div></article><article class="card" data-product="22"><img src="./Projeto/imagens/img23.png" alt="" loading="lazy"><div class="pad"><p class="meta">Bebidas</p><h3>Vinho Frisante Mioranza suave rosé 750 ml</h3><p><strong>R$ 19,90</strong></p><button data-add="22" type="button" aria-label="Adicionar Vinho Frisante Mioranza suave rosé 750 ml">Adicionar</button></div></article><article class="card" data-product="23"><img src="./Projeto/imagens/img24.png" alt="" loading="lazy"><div class="pad"><p class="meta">Bebidas</p><h3>Vinho Frances Bois Mirail Rouge tinto 750 ml</h3><p><strong>R$ 31,90</strong></p><button data-add="23" type="button" aria-label="Adicionar Vinho Frances Bois Mirail Rouge tinto 750 ml">Adicionar</button></div></article><article class="card" data-product="24"><img src="./Projeto/imagens/img25.png" alt="" loading="lazy"><div class="pad"><p class="meta">Bebidas</p><h3>Vinho Chileno Tres Toros cabernet sauvignon tinto 750 ml</h3><p><strong>R$ 29,90</strong></p><button data-add="24" type="button" aria-label="Adicionar Vinho Chileno Tres Toros cabernet sauvignon tinto 750 ml">Adicionar</button></div></article><article class="card" data-product="25"><img src="./Projeto/imagens/img26.png" alt="" loading="lazy"><div class="pad"><p class="meta">Bebidas</p><h3>Vinho Português Terra Mãe tinto 750 ml</h3><p><strong>R$ 30,90</strong></p><button data-add="25" type="button" aria-label="Adicionar Vinho Português Terra Mãe tinto 750 ml">Adicionar</button></div></article><article class="card" data-product="26"><img src="./Projeto/imagens/img27.png" alt="" loading="lazy"><div class="pad"><p class="meta">Higiene e limpeza</p><h3>Kit enxaguante bucal Colgate Plax Total 12 500 ml + Plax 250 ml</h3><p><strong>R$ 16,69</strong></p><button data-add="26" type="button" aria-label="Adicionar Kit enxaguante bucal Colgate Plax Total 12 500 ml + Plax 250 ml">Adicionar</button></div></article><article class="card" data-product="27"><img src="./Projeto/imagens/img28.png" alt="" loading="lazy"><div class="pad"><p class="meta">Higiene e limpeza</p><h3>Kit toalha umedecida Johnson’s c/ 48 unidades Leve 4 Pague 3</h3><p><strong>R$ 32,89</strong></p><button data-add="27" type="button" aria-label="Adicionar Kit toalha umedecida Johnson’s c/ 48 unidades Leve 4 Pague 3">Adicionar</button></div></article><article class="card" data-product="28"><img src="./Projeto/imagens/img29.png" alt="" loading="lazy"><div class="pad"><p class="meta">Higiene e limpeza</p><h3>Lava roupas concentrado Ariel fragrâncias 1,2 L</h3><p><strong>R$ 17,90</strong></p><button data-add="28" type="button" aria-label="Adicionar Lava roupas concentrado Ariel fragrâncias 1,2 L">Adicionar</button></div></article><article class="card" data-product="29"><img src="./Projeto/imagens/img30.png" alt="" loading="lazy"><div class="pad"><p class="meta">Higiene e limpeza</p><h3>Limpador Veja Gold multiuso original 500 ml com 10% de desconto</h3><p><strong>R$ 2,99</strong></p><button data-add="29" type="button" aria-label="Adicionar Limpador Veja Gold multiuso original 500 ml com 10% de desconto">Adicionar</button></div></article><article class="card" data-product="30"><img src="./Projeto/imagens/img31.png" alt="" loading="lazy"><div class="pad"><p class="meta">Higiene e limpeza</p><h3>Papel higiênico Neve folha dupla ou tripla 20/30 metros com 4 unidades</h3><p><strong>R$ 6,99</strong></p><button data-add="30" type="button" aria-label="Adicionar Papel higiênico Neve folha dupla ou tripla 20/30 metros com 4 unidades">Adicionar</button></div></article><article class="card" data-product="31"><img src="./Projeto/imagens/img32.png" alt="" loading="lazy"><div class="pad"><p class="meta">Verduras e Legumes</p><h3>Abobrinha italiana kg</h3><p><strong>R$ 1,99</strong></p><button data-add="31" type="button" aria-label="Adicionar Abobrinha italiana kg">Adicionar</button></div></article><article class="card" data-product="32"><img src="./Projeto/imagens/img33.png" alt="" loading="lazy"><div class="pad"><p class="meta">Verduras e Legumes</p><h3>Alho Roxo cada 100g</h3><p><strong>R$ 2,89</strong></p><button data-add="32" type="button" aria-label="Adicionar Alho Roxo cada 100g">Adicionar</button></div></article><article class="card" data-product="33"><img src="./Projeto/imagens/img34.png" alt="" loading="lazy"><div class="pad"><p class="meta">Verduras e Legumes</p><h3>Batata doce rosada kg</h3><p><strong>R$ 1,99</strong></p><button data-add="33" type="button" aria-label="Adicionar Batata doce rosada kg">Adicionar</button></div></article><article class="card" data-product="34"><img src="./Projeto/imagens/img35.png" alt="" loading="lazy"><div class="pad"><p class="meta">Verduras e Legumes</p><h3>Berinjela kg</h3><p><strong>R$ 3,89</strong></p><button data-add="34" type="button" aria-label="Adicionar Berinjela kg">Adicionar</button></div></article><article class="card" data-product="35"><img src="./Projeto/imagens/img36.png" alt="" loading="lazy"><div class="pad"><p class="meta">Verduras e Legumes</p><h3>Cebola kg</h3><p><strong>R$ 4,49</strong></p><button data-add="35" type="button" aria-label="Adicionar Cebola kg">Adicionar</button></div></article><article class="card" data-product="36"><img src="./Projeto/imagens/img37.png" alt="" loading="lazy"><div class="pad"><p class="meta">Verduras e Legumes</p><h3>Cenoura kg</h3><p><strong>R$ 2,29</strong></p><button data-add="36" type="button" aria-label="Adicionar Cenoura kg">Adicionar</button></div></article><article class="card" data-product="37"><img src="./Projeto/imagens/img42.png" alt="" loading="lazy"><div class="pad"><p class="meta">Verduras e Legumes</p><h3>Mandioquinha kg</h3><p><strong>R$ 6,99</strong></p><button data-add="37" type="button" aria-label="Adicionar Mandioquinha kg">Adicionar</button></div></article><article class="card" data-product="38"><img src="./Projeto/imagens/img44.png" alt="" loading="lazy"><div class="pad"><p class="meta">Verduras e Legumes</p><h3>Pepino japonês kg</h3><p><strong>R$ 2,99</strong></p><button data-add="38" type="button" aria-label="Adicionar Pepino japonês kg">Adicionar</button></div></article><article class="card" data-product="39"><img src="./Projeto/imagens/img45.png" alt="" loading="lazy"><div class="pad"><p class="meta">Verduras e Legumes</p><h3>Pimentão verde kg</h3><p><strong>R$ 3,79</strong></p><button data-add="39" type="button" aria-label="Adicionar Pimentão verde kg">Adicionar</button></div></article><article class="card" data-product="40"><img src="./Projeto/imagens/img46.png" alt="" loading="lazy"><div class="pad"><p class="meta">Verduras e Legumes</p><h3>Tomate carmem kg</h3><p><strong>R$ 3,99</strong></p><button data-add="40" type="button" aria-label="Adicionar Tomate carmem kg">Adicionar</button></div></article><article class="card" data-product="41"><img src="./Projeto/imagens/img47.png" alt="" loading="lazy"><div class="pad"><p class="meta">Verduras e Legumes</p><h3>Tomate Grape Mel Trebeschi 180 g</h3><p><strong>R$ 2,39</strong></p><button data-add="41" type="button" aria-label="Adicionar Tomate Grape Mel Trebeschi 180 g">Adicionar</button></div></article><article class="card" data-product="42"><img src="./Projeto/imagens/img57.png" alt="" loading="lazy"><div class="pad"><p class="meta">Frutas</p><h3>Manga tommy kg</h3><p><strong>R$ 3,99</strong></p><button data-add="42" type="button" aria-label="Adicionar Manga tommy kg">Adicionar</button></div></article><article class="card" data-product="43"><img src="./Projeto/imagens/img58.png" alt="" loading="lazy"><div class="pad"><p class="meta">Frutas</p><h3>Maracujá azedo kg</h3><p><strong>R$ 5,99</strong></p><button data-add="43" type="button" aria-label="Adicionar Maracujá azedo kg">Adicionar</button></div></article><article class="card" data-product="44"><img src="./Projeto/imagens/img59.png" alt="" loading="lazy"><div class="pad"><p class="meta">Frutas</p><h3>Mexerica ponkan kg</h3><p><strong>R$ 2,89</strong></p><button data-add="44" type="button" aria-label="Adicionar Mexerica ponkan kg">Adicionar</button></div></article><article class="card" data-product="45"><img src="./Projeto/imagens/img60.png" alt="" loading="lazy"><div class="pad"><p class="meta">Frutas</p><h3>Pera williams kg</h3><p><strong>R$ 3,99</strong></p><button data-add="45" type="button" aria-label="Adicionar Pera williams kg">Adicionar</button></div></article><article class="card" data-product="46"><img src="./Projeto/imagens/img61.png" alt="" loading="lazy"><div class="pad"><p class="meta">Frutas</p><h3>Uva branca bandeja 500 g</h3><p><strong>R$ 5,99</strong></p><button data-add="46" type="button" aria-label="Adicionar Uva branca bandeja 500 g">Adicionar</button></div></article><article class="card" data-product="47"><img src="./Projeto/imagens/img62.png" alt="" loading="lazy"><div class="pad"><p class="meta">Frutas</p><h3>Uva preta bandeja 500 g</h3><p><strong>R$ 6,49</strong></p><button data-add="47" type="button" aria-label="Adicionar Uva preta bandeja 500 g">Adicionar</button></div></article><article class="card" data-product="48"><img src="./Projeto/imagens/img49.png" alt="" loading="lazy"><div class="pad"><p class="meta">Frutas</p><h3>Abacate kg</h3><p><strong>R$ 4,59</strong></p><button data-add="48" type="button" aria-label="Adicionar Abacate kg">Adicionar</button></div></article><article class="card" data-product="49"><img src="./Projeto/imagens/img50.png" alt="" loading="lazy"><div class="pad"><p class="meta">Frutas</p><h3>Caqui fuyu kg</h3><p><strong>R$ 4,99</strong></p><button data-add="49" type="button" aria-label="Adicionar Caqui fuyu kg">Adicionar</button></div></article><article class="card" data-product="50"><img src="./Projeto/imagens/img51.png" alt="" loading="lazy"><div class="pad"><p class="meta">Frutas</p><h3>Goiaba vermelha kg</h3><p><strong>R$ 3,99</strong></p><button data-add="50" type="button" aria-label="Adicionar Goiaba vermelha kg">Adicionar</button></div></article><article class="card" data-product="51"><img src="./Projeto/imagens/img52.png" alt="" loading="lazy"><div class="pad"><p class="meta">Frutas</p><h3>Laranja pera kg</h3><p><strong>R$ 2,79</strong></p><button data-add="51" type="button" aria-label="Adicionar Laranja pera kg">Adicionar</button></div></article><article class="card" data-product="52"><img src="./Projeto/imagens/img53.png" alt="" loading="lazy"><div class="pad"><p class="meta">Frutas</p><h3>Limão taiti kg</h3><p><strong>R$ 1,99</strong></p><button data-add="52" type="button" aria-label="Adicionar Limão taiti kg">Adicionar</button></div></article><article class="card" data-product="53"><img src="./Projeto/imagens/img54.png" alt="" loading="lazy"><div class="pad"><p class="meta">Frutas</p><h3>Maçã Fuji kg</h3><p><strong>R$ 4,99</strong></p><button data-add="53" type="button" aria-label="Adicionar Maçã Fuji kg">Adicionar</button></div></article><article class="card" data-product="54"><img src="./Projeto/imagens/img55.png" alt="" loading="lazy"><div class="pad"><p class="meta">Frutas</p><h3>Maçã Senninha pacote 1kg</h3><p><strong>R$ 4,49</strong></p><button data-add="54" type="button" aria-label="Adicionar Maçã Senninha pacote 1kg">Adicionar</button></div></article><article class="card" data-product="55"><img src="./Projeto/imagens/img56.png" alt="" loading="lazy"><div class="pad"><p class="meta">Frutas</p><h3>Mamão papaya unid</h3><p><strong>R$ 2,99</strong></p><button data-add="55" type="button" aria-label="Adicionar Mamão papaya unid">Adicionar</button></div></article><article class="card" data-product="56"><img src="./Projeto/imagens/img48.png" alt="" loading="lazy"><div class="pad"><p class="meta">Frutas</p><h3>Abacaxi pérola unid.</h3><p><strong>R$ 5,99</strong></p><button data-add="56" type="button" aria-label="Adicionar Abacaxi pérola unid.">Adicionar</button></div></article><article class="card" data-product="57"><img src="./Projeto/imagens/img38.png" alt="" loading="lazy"><div class="pad"><p class="meta">Peixe e derivados</p><h3>Tilápia inteira fresca kg</h3><p><strong>R$ 17,99</strong></p><button data-add="57" type="button" aria-label="Adicionar Tilápia inteira fresca kg">Adicionar</button></div></article><article class="card" data-product="58"><img src="./Projeto/imagens/img39.png" alt="" loading="lazy"><div class="pad"><p class="meta">Peixe e derivados</p><h3>Tambaqui de cativeiro inteiro fresco kg</h3><p><strong>R$ 21,79</strong></p><button data-add="58" type="button" aria-label="Adicionar Tambaqui de cativeiro inteiro fresco kg">Adicionar</button></div></article><article class="card" data-product="59"><img src="./Projeto/imagens/img40.png" alt="" loading="lazy"><div class="pad"><p class="meta">Peixe e derivados</p><h3>Pintado de cativeiro inteiro fresco kg</h3><p><strong>R$ 28,99</strong></p><button data-add="59" type="button" aria-label="Adicionar Pintado de cativeiro inteiro fresco kg">Adicionar</button></div></article><article class="card" data-product="60"><img src="./Projeto/imagens/img41.png" alt="" loading="lazy"><div class="pad"><p class="meta">Peixe e derivados</p><h3>Camarão Oceani descascado cozido congelado 400 g</h3><p><strong>R$ 39,99</strong></p><button data-add="60" type="button" aria-label="Adicionar Camarão Oceani descascado cozido congelado 400 g">Adicionar</button></div></article></div></section><dialog aria-labelledby="cart-title" id="cart"><form method="dialog"><button class="secondary">Fechar</button></form><h2 id="cart-title">Seu carrinho</h2><ul id="items"></ul><p><strong>Subtotal </strong><output id="subtotal" aria-live="polite"></output></p><p class="muted">Simulação com os preços do catálogo original. Cada adição corresponde à unidade anunciada.</p></dialog><p id="notice" class="muted" role="status"></p></main>
+  <header class="top"><div class="wrap nav"><a class="brand" href="./">Supermercado A</a><nav aria-label="Navegação principal"><a href="#ofertas">Corredores</a><a href="./Projeto/contato.html">Contato</a><button type="button" id="open-cart"><span aria-hidden="true">▤</span> Carrinho <span id="cart-count">(0)</span></button></nav></div></header>
+  <main class="wrap"><section class="produce">
+  <div><p class="edition">A feira na sua cesta</p><h1>Escolha.<br><em>Leve à mesa.</em></h1><a href="#ofertas">Percorrer as ofertas ↓</a></div>
+  <figure><img src="./Projeto/imagens/img48.png" alt="Abacaxi pérola"><figcaption>Da seção de frutas</figcaption></figure>
+</section>
+<section class="section" id="ofertas"><p class="edition">O encarte</p><h2>Ofertas por corredor</h2><div class="controls"><label>Buscar produtos<input id="search" type="search" autocomplete="off"></label><label>Corredor<select id="category"><option value="">Todos</option><option value="Carnes e Frangos">Carnes e Frangos</option><option value="Margarina">Margarina</option><option value="Graos">Graos</option><option value="Temperos">Temperos</option><option value="Doces">Doces</option><option value="Bebidas">Bebidas</option><option value="Higiene e limpeza">Higiene e limpeza</option><option value="Verduras e Legumes">Verduras e Legumes</option><option value="Frutas">Frutas</option><option value="Peixe e derivados">Peixe e derivados</option></select></label></div><p id="count" role="status"></p><div class="grid"><article class="card" data-product="0">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img1.png" alt="" loading="lazy">
+      <p class="meta">Carnes e Frangos</p><h3>Picanha Friboi tradicional peça a vácuo</h3><p class="price">kg R$ 57,99</p>
+    </div>
+    <div class="product-back" id="details-0" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Picanha Friboi tradicional peça a vácuo</h3>
+      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 57,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-0" aria-expanded="false" aria-label="Detalhes de Picanha Friboi tradicional peça a vácuo">Detalhes</button><button data-add="0" type="button" aria-label="Adicionar Picanha Friboi tradicional peça a vácuo">Adicionar</button></div>
+</article><article class="card" data-product="1">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img2.png" alt="" loading="lazy">
+      <p class="meta">Carnes e Frangos</p><h3>Fraldinha Friboi peça kg</h3><p class="price">kg R$ 36,99</p>
+    </div>
+    <div class="product-back" id="details-1" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Fraldinha Friboi peça kg</h3>
+      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 36,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-1" aria-expanded="false" aria-label="Detalhes de Fraldinha Friboi peça kg">Detalhes</button><button data-add="1" type="button" aria-label="Adicionar Fraldinha Friboi peça kg">Adicionar</button></div>
+</article><article class="card" data-product="2">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img3.png" alt="" loading="lazy">
+      <p class="meta">Carnes e Frangos</p><h3>Contrafilé pedaço</h3><p class="price">kg R$ 41,99</p>
+    </div>
+    <div class="product-back" id="details-2" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Contrafilé pedaço</h3>
+      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 41,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-2" aria-expanded="false" aria-label="Detalhes de Contrafilé pedaço">Detalhes</button><button data-add="2" type="button" aria-label="Adicionar Contrafilé pedaço">Adicionar</button></div>
+</article><article class="card" data-product="3">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img4.png" alt="" loading="lazy">
+      <p class="meta">Carnes e Frangos</p><h3>Paleta de cordeiro Do Chef congelada peça</h3><p class="price">kg R$ 45,99</p>
+    </div>
+    <div class="product-back" id="details-3" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Paleta de cordeiro Do Chef congelada peça</h3>
+      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 45,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-3" aria-expanded="false" aria-label="Detalhes de Paleta de cordeiro Do Chef congelada peça">Detalhes</button><button data-add="3" type="button" aria-label="Adicionar Paleta de cordeiro Do Chef congelada peça">Adicionar</button></div>
+</article><article class="card" data-product="4">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img5.png" alt="" loading="lazy">
+      <p class="meta">Carnes e Frangos</p><h3>Cupim Friboi pedaço</h3><p class="price">kg R$ 36,99</p>
+    </div>
+    <div class="product-back" id="details-4" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Cupim Friboi pedaço</h3>
+      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 36,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-4" aria-expanded="false" aria-label="Detalhes de Cupim Friboi pedaço">Detalhes</button><button data-add="4" type="button" aria-label="Adicionar Cupim Friboi pedaço">Adicionar</button></div>
+</article><article class="card" data-product="5">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img6.png" alt="" loading="lazy">
+      <p class="meta">Carnes e Frangos</p><h3>Picanha suína Pamplona temperada resfriada peça</h3><p class="price">kg R$ 26,99</p>
+    </div>
+    <div class="product-back" id="details-5" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Picanha suína Pamplona temperada resfriada peça</h3>
+      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 26,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-5" aria-expanded="false" aria-label="Detalhes de Picanha suína Pamplona temperada resfriada peça">Detalhes</button><button data-add="5" type="button" aria-label="Adicionar Picanha suína Pamplona temperada resfriada peça">Adicionar</button></div>
+</article><article class="card" data-product="6">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img7.png" alt="" loading="lazy">
+      <p class="meta">Carnes e Frangos</p><h3>Costela suína Perdigão a granel</h3><p class="price">kg R$ 21,99</p>
+    </div>
+    <div class="product-back" id="details-6" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Costela suína Perdigão a granel</h3>
+      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 21,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-6" aria-expanded="false" aria-label="Detalhes de Costela suína Perdigão a granel">Detalhes</button><button data-add="6" type="button" aria-label="Adicionar Costela suína Perdigão a granel">Adicionar</button></div>
+</article><article class="card" data-product="7">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img8.png" alt="" loading="lazy">
+      <p class="meta">Carnes e Frangos</p><h3>Bisteca suína Sadia a granel</h3><p class="price">kg R$ 17,99</p>
+    </div>
+    <div class="product-back" id="details-7" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Bisteca suína Sadia a granel</h3>
+      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 17,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-7" aria-expanded="false" aria-label="Detalhes de Bisteca suína Sadia a granel">Detalhes</button><button data-add="7" type="button" aria-label="Adicionar Bisteca suína Sadia a granel">Adicionar</button></div>
+</article><article class="card" data-product="8">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img9.png" alt="" loading="lazy">
+      <p class="meta">Carnes e Frangos</p><h3>Coxinha da asa de frango a granel</h3><p class="price">kg R$ 14,99</p>
+    </div>
+    <div class="product-back" id="details-8" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Coxinha da asa de frango a granel</h3>
+      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 14,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-8" aria-expanded="false" aria-label="Detalhes de Coxinha da asa de frango a granel">Detalhes</button><button data-add="8" type="button" aria-label="Adicionar Coxinha da asa de frango a granel">Adicionar</button></div>
+</article><article class="card" data-product="9">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img10.png" alt="" loading="lazy">
+      <p class="meta">Carnes e Frangos</p><h3>Linguiça toscana Seara a granel</h3><p class="price">kg R$ 15,29</p>
+    </div>
+    <div class="product-back" id="details-9" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Linguiça toscana Seara a granel</h3>
+      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 15,29</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-9" aria-expanded="false" aria-label="Detalhes de Linguiça toscana Seara a granel">Detalhes</button><button data-add="9" type="button" aria-label="Adicionar Linguiça toscana Seara a granel">Adicionar</button></div>
+</article><article class="card" data-product="10">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img11.png" alt="" loading="lazy">
+      <p class="meta">Carnes e Frangos</p><h3>Linguiça calabresa defumada Seara a granel</h3><p class="price">kg R$ 18,59</p>
+    </div>
+    <div class="product-back" id="details-10" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Linguiça calabresa defumada Seara a granel</h3>
+      <dl><dt>Corredor</dt><dd>Carnes e Frangos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>kg R$ 18,59</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-10" aria-expanded="false" aria-label="Detalhes de Linguiça calabresa defumada Seara a granel">Detalhes</button><button data-add="10" type="button" aria-label="Adicionar Linguiça calabresa defumada Seara a granel">Adicionar</button></div>
+</article><article class="card" data-product="11">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img12.png" alt="" loading="lazy">
+      <p class="meta">Margarina</p><h3>Margarina Qualy  tradicional 500 g</h3><p class="price">R$ 4,99</p>
+    </div>
+    <div class="product-back" id="details-11" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Margarina Qualy  tradicional 500 g</h3>
+      <dl><dt>Corredor</dt><dd>Margarina</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 4,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-11" aria-expanded="false" aria-label="Detalhes de Margarina Qualy  tradicional 500 g">Detalhes</button><button data-add="11" type="button" aria-label="Adicionar Margarina Qualy  tradicional 500 g">Adicionar</button></div>
+</article><article class="card" data-product="12">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img13.png" alt="" loading="lazy">
+      <p class="meta">Graos</p><h3>Arroz branco  Blue Ville tipo 1 5 kg</h3><p class="price">R$ 22,98</p>
+    </div>
+    <div class="product-back" id="details-12" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Arroz branco  Blue Ville tipo 1 5 kg</h3>
+      <dl><dt>Corredor</dt><dd>Graos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 22,98</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-12" aria-expanded="false" aria-label="Detalhes de Arroz branco  Blue Ville tipo 1 5 kg">Detalhes</button><button data-add="12" type="button" aria-label="Adicionar Arroz branco  Blue Ville tipo 1 5 kg">Adicionar</button></div>
+</article><article class="card" data-product="13">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img14.png" alt="" loading="lazy">
+      <p class="meta">Temperos</p><h3>Azeite de oliva Gallo clássico extra virgem vidro 500 ml</h3><p class="price">R$ 19,99</p>
+    </div>
+    <div class="product-back" id="details-13" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Azeite de oliva Gallo clássico extra virgem vidro 500 ml</h3>
+      <dl><dt>Corredor</dt><dd>Temperos</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 19,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-13" aria-expanded="false" aria-label="Detalhes de Azeite de oliva Gallo clássico extra virgem vidro 500 ml">Detalhes</button><button data-add="13" type="button" aria-label="Adicionar Azeite de oliva Gallo clássico extra virgem vidro 500 ml">Adicionar</button></div>
+</article><article class="card" data-product="14">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img15.png" alt="" loading="lazy">
+      <p class="meta">Doces</p><h3>Leite condensado Moça semidesnatado TP 395 g</h3><p class="price">R$ 4,69</p>
+    </div>
+    <div class="product-back" id="details-14" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Leite condensado Moça semidesnatado TP 395 g</h3>
+      <dl><dt>Corredor</dt><dd>Doces</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 4,69</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-14" aria-expanded="false" aria-label="Detalhes de Leite condensado Moça semidesnatado TP 395 g">Detalhes</button><button data-add="14" type="button" aria-label="Adicionar Leite condensado Moça semidesnatado TP 395 g">Adicionar</button></div>
+</article><article class="card" data-product="15">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img16.png" alt="" loading="lazy">
+      <p class="meta">Doces</p><h3>Chocolate em tablete Lacta sabores 90 g</h3><p class="price">R$ 4,19</p>
+    </div>
+    <div class="product-back" id="details-15" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Chocolate em tablete Lacta sabores 90 g</h3>
+      <dl><dt>Corredor</dt><dd>Doces</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 4,19</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-15" aria-expanded="false" aria-label="Detalhes de Chocolate em tablete Lacta sabores 90 g">Detalhes</button><button data-add="15" type="button" aria-label="Adicionar Chocolate em tablete Lacta sabores 90 g">Adicionar</button></div>
+</article><article class="card" data-product="16">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img17.png" alt="" loading="lazy">
+      <p class="meta">Doces</p><h3>Chocolate Lindt Lindor Milk ou Swiss Classic 100 g</h3><p class="price">R$ 19,90</p>
+    </div>
+    <div class="product-back" id="details-16" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Chocolate Lindt Lindor Milk ou Swiss Classic 100 g</h3>
+      <dl><dt>Corredor</dt><dd>Doces</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 19,90</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-16" aria-expanded="false" aria-label="Detalhes de Chocolate Lindt Lindor Milk ou Swiss Classic 100 g">Detalhes</button><button data-add="16" type="button" aria-label="Adicionar Chocolate Lindt Lindor Milk ou Swiss Classic 100 g">Adicionar</button></div>
+</article><article class="card" data-product="17">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img18.png" alt="" loading="lazy">
+      <p class="meta">Bebidas</p><h3>Refrigerante H2OH! sabores pet 1,5 L</h3><p class="price">R$ 4,99</p>
+    </div>
+    <div class="product-back" id="details-17" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Refrigerante H2OH! sabores pet 1,5 L</h3>
+      <dl><dt>Corredor</dt><dd>Bebidas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 4,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-17" aria-expanded="false" aria-label="Detalhes de Refrigerante H2OH! sabores pet 1,5 L">Detalhes</button><button data-add="17" type="button" aria-label="Adicionar Refrigerante H2OH! sabores pet 1,5 L">Adicionar</button></div>
+</article><article class="card" data-product="18">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img19.png" alt="" loading="lazy">
+      <p class="meta">Bebidas</p><h3>Cerveja Bohemia puro malte lata 350 ml</h3><p class="price">R$ 2,49</p>
+    </div>
+    <div class="product-back" id="details-18" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Cerveja Bohemia puro malte lata 350 ml</h3>
+      <dl><dt>Corredor</dt><dd>Bebidas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 2,49</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-18" aria-expanded="false" aria-label="Detalhes de Cerveja Bohemia puro malte lata 350 ml">Detalhes</button><button data-add="18" type="button" aria-label="Adicionar Cerveja Bohemia puro malte lata 350 ml">Adicionar</button></div>
+</article><article class="card" data-product="19">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img20.png" alt="" loading="lazy">
+      <p class="meta">Bebidas</p><h3>Vinho Espumante Casa Perini moscatel branco 750 ml</h3><p class="price">R$ 46,99</p>
+    </div>
+    <div class="product-back" id="details-19" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Vinho Espumante Casa Perini moscatel branco 750 ml</h3>
+      <dl><dt>Corredor</dt><dd>Bebidas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 46,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-19" aria-expanded="false" aria-label="Detalhes de Vinho Espumante Casa Perini moscatel branco 750 ml">Detalhes</button><button data-add="19" type="button" aria-label="Adicionar Vinho Espumante Casa Perini moscatel branco 750 ml">Adicionar</button></div>
+</article><article class="card" data-product="20">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img21.png" alt="" loading="lazy">
+      <p class="meta">Bebidas</p><h3>Vinho Espumante Salton moscatel branco 750 ml</h3><p class="price">R$ 29,90</p>
+    </div>
+    <div class="product-back" id="details-20" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Vinho Espumante Salton moscatel branco 750 ml</h3>
+      <dl><dt>Corredor</dt><dd>Bebidas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 29,90</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-20" aria-expanded="false" aria-label="Detalhes de Vinho Espumante Salton moscatel branco 750 ml">Detalhes</button><button data-add="20" type="button" aria-label="Adicionar Vinho Espumante Salton moscatel branco 750 ml">Adicionar</button></div>
+</article><article class="card" data-product="21">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img22.png" alt="" loading="lazy">
+      <p class="meta">Bebidas</p><h3>Vinho Salton Intenso merlot tinto 750 ml</h3><p class="price">R$ 31,90</p>
+    </div>
+    <div class="product-back" id="details-21" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Vinho Salton Intenso merlot tinto 750 ml</h3>
+      <dl><dt>Corredor</dt><dd>Bebidas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 31,90</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-21" aria-expanded="false" aria-label="Detalhes de Vinho Salton Intenso merlot tinto 750 ml">Detalhes</button><button data-add="21" type="button" aria-label="Adicionar Vinho Salton Intenso merlot tinto 750 ml">Adicionar</button></div>
+</article><article class="card" data-product="22">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img23.png" alt="" loading="lazy">
+      <p class="meta">Bebidas</p><h3>Vinho Frisante Mioranza suave rosé 750 ml</h3><p class="price">R$ 19,90</p>
+    </div>
+    <div class="product-back" id="details-22" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Vinho Frisante Mioranza suave rosé 750 ml</h3>
+      <dl><dt>Corredor</dt><dd>Bebidas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 19,90</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-22" aria-expanded="false" aria-label="Detalhes de Vinho Frisante Mioranza suave rosé 750 ml">Detalhes</button><button data-add="22" type="button" aria-label="Adicionar Vinho Frisante Mioranza suave rosé 750 ml">Adicionar</button></div>
+</article><article class="card" data-product="23">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img24.png" alt="" loading="lazy">
+      <p class="meta">Bebidas</p><h3>Vinho Frances Bois Mirail Rouge tinto 750 ml</h3><p class="price">R$ 31,90</p>
+    </div>
+    <div class="product-back" id="details-23" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Vinho Frances Bois Mirail Rouge tinto 750 ml</h3>
+      <dl><dt>Corredor</dt><dd>Bebidas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 31,90</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-23" aria-expanded="false" aria-label="Detalhes de Vinho Frances Bois Mirail Rouge tinto 750 ml">Detalhes</button><button data-add="23" type="button" aria-label="Adicionar Vinho Frances Bois Mirail Rouge tinto 750 ml">Adicionar</button></div>
+</article><article class="card" data-product="24">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img25.png" alt="" loading="lazy">
+      <p class="meta">Bebidas</p><h3>Vinho Chileno Tres Toros cabernet sauvignon tinto 750 ml</h3><p class="price">R$ 29,90</p>
+    </div>
+    <div class="product-back" id="details-24" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Vinho Chileno Tres Toros cabernet sauvignon tinto 750 ml</h3>
+      <dl><dt>Corredor</dt><dd>Bebidas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 29,90</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-24" aria-expanded="false" aria-label="Detalhes de Vinho Chileno Tres Toros cabernet sauvignon tinto 750 ml">Detalhes</button><button data-add="24" type="button" aria-label="Adicionar Vinho Chileno Tres Toros cabernet sauvignon tinto 750 ml">Adicionar</button></div>
+</article><article class="card" data-product="25">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img26.png" alt="" loading="lazy">
+      <p class="meta">Bebidas</p><h3>Vinho Português Terra Mãe tinto 750 ml</h3><p class="price">R$ 30,90</p>
+    </div>
+    <div class="product-back" id="details-25" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Vinho Português Terra Mãe tinto 750 ml</h3>
+      <dl><dt>Corredor</dt><dd>Bebidas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 30,90</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-25" aria-expanded="false" aria-label="Detalhes de Vinho Português Terra Mãe tinto 750 ml">Detalhes</button><button data-add="25" type="button" aria-label="Adicionar Vinho Português Terra Mãe tinto 750 ml">Adicionar</button></div>
+</article><article class="card" data-product="26">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img27.png" alt="" loading="lazy">
+      <p class="meta">Higiene e limpeza</p><h3>Kit enxaguante bucal Colgate Plax Total 12 500 ml + Plax 250 ml</h3><p class="price">R$ 16,69</p>
+    </div>
+    <div class="product-back" id="details-26" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Kit enxaguante bucal Colgate Plax Total 12 500 ml + Plax 250 ml</h3>
+      <dl><dt>Corredor</dt><dd>Higiene e limpeza</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 16,69</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-26" aria-expanded="false" aria-label="Detalhes de Kit enxaguante bucal Colgate Plax Total 12 500 ml + Plax 250 ml">Detalhes</button><button data-add="26" type="button" aria-label="Adicionar Kit enxaguante bucal Colgate Plax Total 12 500 ml + Plax 250 ml">Adicionar</button></div>
+</article><article class="card" data-product="27">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img28.png" alt="" loading="lazy">
+      <p class="meta">Higiene e limpeza</p><h3>Kit toalha umedecida Johnson’s c/ 48 unidades Leve 4 Pague 3</h3><p class="price">R$ 32,89</p>
+    </div>
+    <div class="product-back" id="details-27" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Kit toalha umedecida Johnson’s c/ 48 unidades Leve 4 Pague 3</h3>
+      <dl><dt>Corredor</dt><dd>Higiene e limpeza</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 32,89</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-27" aria-expanded="false" aria-label="Detalhes de Kit toalha umedecida Johnson’s c/ 48 unidades Leve 4 Pague 3">Detalhes</button><button data-add="27" type="button" aria-label="Adicionar Kit toalha umedecida Johnson’s c/ 48 unidades Leve 4 Pague 3">Adicionar</button></div>
+</article><article class="card" data-product="28">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img29.png" alt="" loading="lazy">
+      <p class="meta">Higiene e limpeza</p><h3>Lava roupas concentrado Ariel fragrâncias 1,2 L</h3><p class="price">R$ 17,90</p>
+    </div>
+    <div class="product-back" id="details-28" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Lava roupas concentrado Ariel fragrâncias 1,2 L</h3>
+      <dl><dt>Corredor</dt><dd>Higiene e limpeza</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 17,90</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-28" aria-expanded="false" aria-label="Detalhes de Lava roupas concentrado Ariel fragrâncias 1,2 L">Detalhes</button><button data-add="28" type="button" aria-label="Adicionar Lava roupas concentrado Ariel fragrâncias 1,2 L">Adicionar</button></div>
+</article><article class="card" data-product="29">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img30.png" alt="" loading="lazy">
+      <p class="meta">Higiene e limpeza</p><h3>Limpador Veja Gold multiuso original 500 ml com 10% de desconto</h3><p class="price">R$ 2,99</p>
+    </div>
+    <div class="product-back" id="details-29" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Limpador Veja Gold multiuso original 500 ml com 10% de desconto</h3>
+      <dl><dt>Corredor</dt><dd>Higiene e limpeza</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 2,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-29" aria-expanded="false" aria-label="Detalhes de Limpador Veja Gold multiuso original 500 ml com 10% de desconto">Detalhes</button><button data-add="29" type="button" aria-label="Adicionar Limpador Veja Gold multiuso original 500 ml com 10% de desconto">Adicionar</button></div>
+</article><article class="card" data-product="30">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img31.png" alt="" loading="lazy">
+      <p class="meta">Higiene e limpeza</p><h3>Papel higiênico Neve folha dupla ou tripla 20/30 metros com 4 unidades</h3><p class="price">R$ 6,99</p>
+    </div>
+    <div class="product-back" id="details-30" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Papel higiênico Neve folha dupla ou tripla 20/30 metros com 4 unidades</h3>
+      <dl><dt>Corredor</dt><dd>Higiene e limpeza</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 6,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-30" aria-expanded="false" aria-label="Detalhes de Papel higiênico Neve folha dupla ou tripla 20/30 metros com 4 unidades">Detalhes</button><button data-add="30" type="button" aria-label="Adicionar Papel higiênico Neve folha dupla ou tripla 20/30 metros com 4 unidades">Adicionar</button></div>
+</article><article class="card" data-product="31">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img32.png" alt="" loading="lazy">
+      <p class="meta">Verduras e Legumes</p><h3>Abobrinha italiana kg</h3><p class="price">R$ 1,99</p>
+    </div>
+    <div class="product-back" id="details-31" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Abobrinha italiana kg</h3>
+      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 1,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-31" aria-expanded="false" aria-label="Detalhes de Abobrinha italiana kg">Detalhes</button><button data-add="31" type="button" aria-label="Adicionar Abobrinha italiana kg">Adicionar</button></div>
+</article><article class="card" data-product="32">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img33.png" alt="" loading="lazy">
+      <p class="meta">Verduras e Legumes</p><h3>Alho Roxo cada 100g</h3><p class="price">R$ 2,89</p>
+    </div>
+    <div class="product-back" id="details-32" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Alho Roxo cada 100g</h3>
+      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 2,89</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-32" aria-expanded="false" aria-label="Detalhes de Alho Roxo cada 100g">Detalhes</button><button data-add="32" type="button" aria-label="Adicionar Alho Roxo cada 100g">Adicionar</button></div>
+</article><article class="card" data-product="33">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img34.png" alt="" loading="lazy">
+      <p class="meta">Verduras e Legumes</p><h3>Batata doce rosada kg</h3><p class="price">R$ 1,99</p>
+    </div>
+    <div class="product-back" id="details-33" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Batata doce rosada kg</h3>
+      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 1,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-33" aria-expanded="false" aria-label="Detalhes de Batata doce rosada kg">Detalhes</button><button data-add="33" type="button" aria-label="Adicionar Batata doce rosada kg">Adicionar</button></div>
+</article><article class="card" data-product="34">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img35.png" alt="" loading="lazy">
+      <p class="meta">Verduras e Legumes</p><h3>Berinjela kg</h3><p class="price">R$ 3,89</p>
+    </div>
+    <div class="product-back" id="details-34" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Berinjela kg</h3>
+      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 3,89</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-34" aria-expanded="false" aria-label="Detalhes de Berinjela kg">Detalhes</button><button data-add="34" type="button" aria-label="Adicionar Berinjela kg">Adicionar</button></div>
+</article><article class="card" data-product="35">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img36.png" alt="" loading="lazy">
+      <p class="meta">Verduras e Legumes</p><h3>Cebola kg</h3><p class="price">R$ 4,49</p>
+    </div>
+    <div class="product-back" id="details-35" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Cebola kg</h3>
+      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 4,49</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-35" aria-expanded="false" aria-label="Detalhes de Cebola kg">Detalhes</button><button data-add="35" type="button" aria-label="Adicionar Cebola kg">Adicionar</button></div>
+</article><article class="card" data-product="36">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img37.png" alt="" loading="lazy">
+      <p class="meta">Verduras e Legumes</p><h3>Cenoura kg</h3><p class="price">R$ 2,29</p>
+    </div>
+    <div class="product-back" id="details-36" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Cenoura kg</h3>
+      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 2,29</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-36" aria-expanded="false" aria-label="Detalhes de Cenoura kg">Detalhes</button><button data-add="36" type="button" aria-label="Adicionar Cenoura kg">Adicionar</button></div>
+</article><article class="card" data-product="37">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img42.png" alt="" loading="lazy">
+      <p class="meta">Verduras e Legumes</p><h3>Mandioquinha kg</h3><p class="price">R$ 6,99</p>
+    </div>
+    <div class="product-back" id="details-37" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Mandioquinha kg</h3>
+      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 6,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-37" aria-expanded="false" aria-label="Detalhes de Mandioquinha kg">Detalhes</button><button data-add="37" type="button" aria-label="Adicionar Mandioquinha kg">Adicionar</button></div>
+</article><article class="card" data-product="38">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img44.png" alt="" loading="lazy">
+      <p class="meta">Verduras e Legumes</p><h3>Pepino japonês kg</h3><p class="price">R$ 2,99</p>
+    </div>
+    <div class="product-back" id="details-38" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Pepino japonês kg</h3>
+      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 2,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-38" aria-expanded="false" aria-label="Detalhes de Pepino japonês kg">Detalhes</button><button data-add="38" type="button" aria-label="Adicionar Pepino japonês kg">Adicionar</button></div>
+</article><article class="card" data-product="39">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img45.png" alt="" loading="lazy">
+      <p class="meta">Verduras e Legumes</p><h3>Pimentão verde kg</h3><p class="price">R$ 3,79</p>
+    </div>
+    <div class="product-back" id="details-39" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Pimentão verde kg</h3>
+      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 3,79</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-39" aria-expanded="false" aria-label="Detalhes de Pimentão verde kg">Detalhes</button><button data-add="39" type="button" aria-label="Adicionar Pimentão verde kg">Adicionar</button></div>
+</article><article class="card" data-product="40">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img46.png" alt="" loading="lazy">
+      <p class="meta">Verduras e Legumes</p><h3>Tomate carmem kg</h3><p class="price">R$ 3,99</p>
+    </div>
+    <div class="product-back" id="details-40" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Tomate carmem kg</h3>
+      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 3,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-40" aria-expanded="false" aria-label="Detalhes de Tomate carmem kg">Detalhes</button><button data-add="40" type="button" aria-label="Adicionar Tomate carmem kg">Adicionar</button></div>
+</article><article class="card" data-product="41">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img47.png" alt="" loading="lazy">
+      <p class="meta">Verduras e Legumes</p><h3>Tomate Grape Mel Trebeschi 180 g</h3><p class="price">R$ 2,39</p>
+    </div>
+    <div class="product-back" id="details-41" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Tomate Grape Mel Trebeschi 180 g</h3>
+      <dl><dt>Corredor</dt><dd>Verduras e Legumes</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 2,39</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-41" aria-expanded="false" aria-label="Detalhes de Tomate Grape Mel Trebeschi 180 g">Detalhes</button><button data-add="41" type="button" aria-label="Adicionar Tomate Grape Mel Trebeschi 180 g">Adicionar</button></div>
+</article><article class="card" data-product="42">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img57.png" alt="" loading="lazy">
+      <p class="meta">Frutas</p><h3>Manga tommy kg</h3><p class="price">R$ 3,99</p>
+    </div>
+    <div class="product-back" id="details-42" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Manga tommy kg</h3>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 3,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-42" aria-expanded="false" aria-label="Detalhes de Manga tommy kg">Detalhes</button><button data-add="42" type="button" aria-label="Adicionar Manga tommy kg">Adicionar</button></div>
+</article><article class="card" data-product="43">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img58.png" alt="" loading="lazy">
+      <p class="meta">Frutas</p><h3>Maracujá azedo kg</h3><p class="price">R$ 5,99</p>
+    </div>
+    <div class="product-back" id="details-43" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Maracujá azedo kg</h3>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 5,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-43" aria-expanded="false" aria-label="Detalhes de Maracujá azedo kg">Detalhes</button><button data-add="43" type="button" aria-label="Adicionar Maracujá azedo kg">Adicionar</button></div>
+</article><article class="card" data-product="44">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img59.png" alt="" loading="lazy">
+      <p class="meta">Frutas</p><h3>Mexerica ponkan kg</h3><p class="price">R$ 2,89</p>
+    </div>
+    <div class="product-back" id="details-44" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Mexerica ponkan kg</h3>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 2,89</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-44" aria-expanded="false" aria-label="Detalhes de Mexerica ponkan kg">Detalhes</button><button data-add="44" type="button" aria-label="Adicionar Mexerica ponkan kg">Adicionar</button></div>
+</article><article class="card" data-product="45">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img60.png" alt="" loading="lazy">
+      <p class="meta">Frutas</p><h3>Pera williams kg</h3><p class="price">R$ 3,99</p>
+    </div>
+    <div class="product-back" id="details-45" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Pera williams kg</h3>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 3,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-45" aria-expanded="false" aria-label="Detalhes de Pera williams kg">Detalhes</button><button data-add="45" type="button" aria-label="Adicionar Pera williams kg">Adicionar</button></div>
+</article><article class="card" data-product="46">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img61.png" alt="" loading="lazy">
+      <p class="meta">Frutas</p><h3>Uva branca bandeja 500 g</h3><p class="price">R$ 5,99</p>
+    </div>
+    <div class="product-back" id="details-46" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Uva branca bandeja 500 g</h3>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 5,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-46" aria-expanded="false" aria-label="Detalhes de Uva branca bandeja 500 g">Detalhes</button><button data-add="46" type="button" aria-label="Adicionar Uva branca bandeja 500 g">Adicionar</button></div>
+</article><article class="card" data-product="47">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img62.png" alt="" loading="lazy">
+      <p class="meta">Frutas</p><h3>Uva preta bandeja 500 g</h3><p class="price">R$ 6,49</p>
+    </div>
+    <div class="product-back" id="details-47" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Uva preta bandeja 500 g</h3>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 6,49</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-47" aria-expanded="false" aria-label="Detalhes de Uva preta bandeja 500 g">Detalhes</button><button data-add="47" type="button" aria-label="Adicionar Uva preta bandeja 500 g">Adicionar</button></div>
+</article><article class="card" data-product="48">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img49.png" alt="" loading="lazy">
+      <p class="meta">Frutas</p><h3>Abacate kg</h3><p class="price">R$ 4,59</p>
+    </div>
+    <div class="product-back" id="details-48" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Abacate kg</h3>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 4,59</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-48" aria-expanded="false" aria-label="Detalhes de Abacate kg">Detalhes</button><button data-add="48" type="button" aria-label="Adicionar Abacate kg">Adicionar</button></div>
+</article><article class="card" data-product="49">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img50.png" alt="" loading="lazy">
+      <p class="meta">Frutas</p><h3>Caqui fuyu kg</h3><p class="price">R$ 4,99</p>
+    </div>
+    <div class="product-back" id="details-49" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Caqui fuyu kg</h3>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 4,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-49" aria-expanded="false" aria-label="Detalhes de Caqui fuyu kg">Detalhes</button><button data-add="49" type="button" aria-label="Adicionar Caqui fuyu kg">Adicionar</button></div>
+</article><article class="card" data-product="50">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img51.png" alt="" loading="lazy">
+      <p class="meta">Frutas</p><h3>Goiaba vermelha kg</h3><p class="price">R$ 3,99</p>
+    </div>
+    <div class="product-back" id="details-50" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Goiaba vermelha kg</h3>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 3,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-50" aria-expanded="false" aria-label="Detalhes de Goiaba vermelha kg">Detalhes</button><button data-add="50" type="button" aria-label="Adicionar Goiaba vermelha kg">Adicionar</button></div>
+</article><article class="card" data-product="51">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img52.png" alt="" loading="lazy">
+      <p class="meta">Frutas</p><h3>Laranja pera kg</h3><p class="price">R$ 2,79</p>
+    </div>
+    <div class="product-back" id="details-51" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Laranja pera kg</h3>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 2,79</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-51" aria-expanded="false" aria-label="Detalhes de Laranja pera kg">Detalhes</button><button data-add="51" type="button" aria-label="Adicionar Laranja pera kg">Adicionar</button></div>
+</article><article class="card" data-product="52">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img53.png" alt="" loading="lazy">
+      <p class="meta">Frutas</p><h3>Limão taiti kg</h3><p class="price">R$ 1,99</p>
+    </div>
+    <div class="product-back" id="details-52" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Limão taiti kg</h3>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 1,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-52" aria-expanded="false" aria-label="Detalhes de Limão taiti kg">Detalhes</button><button data-add="52" type="button" aria-label="Adicionar Limão taiti kg">Adicionar</button></div>
+</article><article class="card" data-product="53">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img54.png" alt="" loading="lazy">
+      <p class="meta">Frutas</p><h3>Maçã Fuji kg</h3><p class="price">R$ 4,99</p>
+    </div>
+    <div class="product-back" id="details-53" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Maçã Fuji kg</h3>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 4,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-53" aria-expanded="false" aria-label="Detalhes de Maçã Fuji kg">Detalhes</button><button data-add="53" type="button" aria-label="Adicionar Maçã Fuji kg">Adicionar</button></div>
+</article><article class="card" data-product="54">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img55.png" alt="" loading="lazy">
+      <p class="meta">Frutas</p><h3>Maçã Senninha pacote 1kg</h3><p class="price">R$ 4,49</p>
+    </div>
+    <div class="product-back" id="details-54" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Maçã Senninha pacote 1kg</h3>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 4,49</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-54" aria-expanded="false" aria-label="Detalhes de Maçã Senninha pacote 1kg">Detalhes</button><button data-add="54" type="button" aria-label="Adicionar Maçã Senninha pacote 1kg">Adicionar</button></div>
+</article><article class="card" data-product="55">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img56.png" alt="" loading="lazy">
+      <p class="meta">Frutas</p><h3>Mamão papaya unid</h3><p class="price">R$ 2,99</p>
+    </div>
+    <div class="product-back" id="details-55" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Mamão papaya unid</h3>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 2,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-55" aria-expanded="false" aria-label="Detalhes de Mamão papaya unid">Detalhes</button><button data-add="55" type="button" aria-label="Adicionar Mamão papaya unid">Adicionar</button></div>
+</article><article class="card" data-product="56">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img48.png" alt="" loading="lazy">
+      <p class="meta">Frutas</p><h3>Abacaxi pérola unid.</h3><p class="price">R$ 5,99</p>
+    </div>
+    <div class="product-back" id="details-56" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Abacaxi pérola unid.</h3>
+      <dl><dt>Corredor</dt><dd>Frutas</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 5,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-56" aria-expanded="false" aria-label="Detalhes de Abacaxi pérola unid.">Detalhes</button><button data-add="56" type="button" aria-label="Adicionar Abacaxi pérola unid.">Adicionar</button></div>
+</article><article class="card" data-product="57">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img38.png" alt="" loading="lazy">
+      <p class="meta">Peixe e derivados</p><h3>Tilápia inteira fresca kg</h3><p class="price">R$ 17,99</p>
+    </div>
+    <div class="product-back" id="details-57" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Tilápia inteira fresca kg</h3>
+      <dl><dt>Corredor</dt><dd>Peixe e derivados</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 17,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-57" aria-expanded="false" aria-label="Detalhes de Tilápia inteira fresca kg">Detalhes</button><button data-add="57" type="button" aria-label="Adicionar Tilápia inteira fresca kg">Adicionar</button></div>
+</article><article class="card" data-product="58">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img39.png" alt="" loading="lazy">
+      <p class="meta">Peixe e derivados</p><h3>Tambaqui de cativeiro inteiro fresco kg</h3><p class="price">R$ 21,79</p>
+    </div>
+    <div class="product-back" id="details-58" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Tambaqui de cativeiro inteiro fresco kg</h3>
+      <dl><dt>Corredor</dt><dd>Peixe e derivados</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 21,79</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-58" aria-expanded="false" aria-label="Detalhes de Tambaqui de cativeiro inteiro fresco kg">Detalhes</button><button data-add="58" type="button" aria-label="Adicionar Tambaqui de cativeiro inteiro fresco kg">Adicionar</button></div>
+</article><article class="card" data-product="59">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img40.png" alt="" loading="lazy">
+      <p class="meta">Peixe e derivados</p><h3>Pintado de cativeiro inteiro fresco kg</h3><p class="price">R$ 28,99</p>
+    </div>
+    <div class="product-back" id="details-59" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Pintado de cativeiro inteiro fresco kg</h3>
+      <dl><dt>Corredor</dt><dd>Peixe e derivados</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 28,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-59" aria-expanded="false" aria-label="Detalhes de Pintado de cativeiro inteiro fresco kg">Detalhes</button><button data-add="59" type="button" aria-label="Adicionar Pintado de cativeiro inteiro fresco kg">Adicionar</button></div>
+</article><article class="card" data-product="60">
+  <div class="product-flip">
+    <div class="product-front">
+      <img src="./Projeto/imagens/img41.png" alt="" loading="lazy">
+      <p class="meta">Peixe e derivados</p><h3>Camarão Oceani descascado cozido congelado 400 g</h3><p class="price">R$ 39,99</p>
+    </div>
+    <div class="product-back" id="details-60" inert aria-hidden="true">
+      <p class="meta">Ficha do encarte</p><h3>Camarão Oceani descascado cozido congelado 400 g</h3>
+      <dl><dt>Corredor</dt><dd>Peixe e derivados</dd><dt>Origem do produto</dt><dd>Não informada no encarte</dd><dt>Oferta</dt><dd>R$ 39,99</dd><dt>Informação nutricional</dt><dd>Consulte a embalagem</dd></dl>
+    </div>
+  </div>
+  <div class="product-actions"><button type="button" class="details" data-details aria-controls="details-60" aria-expanded="false" aria-label="Detalhes de Camarão Oceani descascado cozido congelado 400 g">Detalhes</button><button data-add="60" type="button" aria-label="Adicionar Camarão Oceani descascado cozido congelado 400 g">Adicionar</button></div>
+</article></div></section><dialog aria-labelledby="cart-title" id="cart"><form method="dialog"><button class="secondary">Fechar</button></form><h2 id="cart-title">Seu carrinho</h2><ul id="items"></ul><p><strong>Subtotal </strong><output id="subtotal" aria-live="polite"></output></p><p class="muted">Simulação com os preços do catálogo original. Cada adição corresponde à unidade anunciada.</p></dialog><p id="notice" class="muted" role="status"></p></main>
   <footer><div class="wrap">Catálogo demonstrativo · <a href="./Projeto/index.html">Versão original</a></div></footer>
 </body>
 </html>
