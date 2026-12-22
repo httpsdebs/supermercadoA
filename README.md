@@ -9,6 +9,10 @@
 Encarte interativo com 61 ofertas em cartões 3D.<br>
 Busque produtos e estime quantas unidades comprar para uma receita.
 
+## Interação
+
+Use Detalhes para virar uma oferta em 3D. Ao adicionar o item, a imagem percorre uma trajetória em arco até o carrinho.
+
 ## Tecnologias
 
 HTML, CSS, JavaScript.
